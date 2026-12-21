@@ -44,7 +44,7 @@ export default function Header({ active }) {
         Skip to main content
       </a>
 
-      <nav style={{
+      <nav className="loomyrah-header" style={{
         position: 'sticky',
         top: 0,
         zIndex: 9999,
@@ -57,7 +57,7 @@ export default function Header({ active }) {
         boxSizing: 'border-box',
       }}>
         <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0', width: '100%' }}>
-          <div style={{
+          <div className="header-top" style={{
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'space-between',
@@ -80,15 +80,12 @@ export default function Header({ active }) {
               </Link>
             </div>
 
-            {/* Desktop nav links — hidden on mobile */}
-            <div style={{
+            {/* Desktop nav links */}
+            <div className="desktop-nav" style={{
               display: 'flex',
               alignItems: 'center',
               gap: '0.4rem',
               flexWrap: 'wrap',
-              '@media (max-width: 767px)': {
-                display: 'none',
-              },
             }}>
               {navItems.map((item) => {
                 const isActive = active === item.href;
@@ -131,14 +128,11 @@ export default function Header({ active }) {
               </a>
             </div>
 
-            {/* Desktop social links — hidden on mobile */}
-            <div style={{
+            {/* Desktop social links */}
+            <div className="desktop-social" style={{
               display: 'flex',
               alignItems: 'center',
               gap: '0.4rem',
-              '@media (max-width: 767px)': {
-                display: 'none',
-              },
             }}>
               <ThemeToggle />
               <a href="mailto:Injuredworker34@gmail.com" style={{
@@ -227,8 +221,9 @@ export default function Header({ active }) {
               }}>📷</a>
             </div>
 
-            {/* Mobile hamburger toggle — visible on mobile only */}
+            {/* Mobile hamburger toggle */}
             <button
+              className="mobile-toggle"
               onClick={() => setMenuOpen(!menuOpen)}
               aria-expanded={menuOpen}
               aria-controls="mobile-menu"

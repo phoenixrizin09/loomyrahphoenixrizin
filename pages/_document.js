@@ -5,6 +5,16 @@ export default function Document() {
     <Html lang="en">
       <Head>
         <meta name="description" content="LOOMYRAH is an independent platform exploring uncomfortable truths, breaking stigmas, challenging systemic injustice, amplifying overlooked voices and promoting compassion, justice, accessibility and accountability." />
+        <style jsx global>{`
+          @media (max-width: 767px) {
+            .desktop-nav { display: none !important; }
+            .desktop-social { display: none !important; }
+            .mobile-toggle { display: flex !important; }
+          }
+          @media (min-width: 768px) {
+            .mobile-toggle { display: none !important; }
+          }
+        `}</style>
         <style jsx>{`
           :root {
             --bg-color: #050505;
