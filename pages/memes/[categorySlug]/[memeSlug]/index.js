@@ -24,7 +24,7 @@ export async function getStaticProps({ params }) {
     return { notFound: true };
   }
 
-  const base = 'https://injuredworkersunite.pages.dev';
+  const base = 'https://loomyrahphoenixrizin.pages.dev';
   const permalink = `${base}/memes/${m.category_slug}/${m.slug}/`;
   const imageUrl = `${base}/images/memes/${m.category_slug}/${m.filename}`;
 
@@ -39,7 +39,13 @@ export async function getStaticProps({ params }) {
 
 export default function MemePage({ meme, permalink, imageUrl }) {
   return (
-    <div style={{ minHeight: '100vh', background: '#050505', color: '#F3F0F8', fontFamily: 'system-ui, -apple-system, sans-serif' }}>
+    <div style={{
+      minHeight: '100vh',
+      background: '#050505',
+      color: '#F3F0F8',
+      fontFamily: 'system-ui, -apple-system, sans-serif',
+      padding: 'clamp(1rem, 4vw, 2rem)'
+    }}>
       <Head>
         <title>{meme.slug.replace(/-/g, ' ')} — Memes — LOOMYRAH</title>
         <meta name="description" content={meme.caption} />
@@ -54,12 +60,12 @@ export default function MemePage({ meme, permalink, imageUrl }) {
       <a href="#main-content" className="skip-link" style={{ position: 'absolute', top: '-100px', left: 0, background: '#42C8C1', color: '#050505', padding: '0.75rem 1.5rem', zIndex: 10000, borderRadius: '0 0 8px 8px', textDecoration: 'none', fontWeight: 'bold' }}>
         Skip to main content
       </a>
-      <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '2rem' }} id="main-content">
+      <div id="main-content">
         <nav style={{ marginBottom: '1rem' }}>
-          <Link href={`/memes/${meme.category_slug}`} style={{ color: '#56328A', textDecoration: 'none', marginRight: '1rem' }}>
+          <Link href={`/memes/${meme.category_slug}`} style={{ color: '#B99AEF', textDecoration: 'none', marginRight: '1rem' }}>
             ← Back to {meme.category.replace(/^\d+\s*/, '')}
           </Link>
-          <Link href="/memes" style={{ color: '#56328A', textDecoration: 'none' }}>
+          <Link href="/memes" style={{ color: '#B99AEF', textDecoration: 'none' }}>
             All Memes
           </Link>
         </nav>
@@ -139,7 +145,7 @@ export default function MemePage({ meme, permalink, imageUrl }) {
 
           <aside style={{ maxWidth: '400px' }}>
             <div style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(86, 50, 138, 0.2)', borderRadius: '15px', padding: '1.5rem', position: 'sticky', top: '2rem' }}>
-              <h2 style={{ color: '#56328A', marginTop: 0, fontSize: '1.25rem', marginBottom: '1rem' }}>About this meme</h2>
+              <h2 style={{ color: '#B99AEF', marginTop: 0, fontSize: '1.25rem', marginBottom: '1rem' }}>About this meme</h2>
               <p style={{ color: '#B99AEF', fontSize: '0.9rem', lineHeight: 1.7, margin: '0 0 1rem 0' }}>{meme.caption}</p>
               <p style={{ fontSize: '0.85rem', opacity: 0.8, margin: 0 }}>
                 Category: <strong>{meme.category.replace(/^\d+\s*/, '')}</strong>
@@ -148,7 +154,15 @@ export default function MemePage({ meme, permalink, imageUrl }) {
           </aside>
         </div>
 
-        <div style={{ maxWidth: '800px', margin: '3rem auto', padding: '2rem', background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(86, 50, 138, 0.2)', borderRadius: '15px', textAlign: 'left' }}>
+        <div style={{
+        maxWidth: '100%',
+        margin: '3rem auto',
+        padding: '2rem',
+        background: 'rgba(255,255,255,0.03)',
+        border: '1px solid rgba(86, 50, 138, 0.2)',
+        borderRadius: '15px',
+        textAlign: 'left'
+      }}>
           <p style={{ fontSize: '0.9rem', opacity: 0.85, lineHeight: 1.7, marginBottom: '1rem' }}>
             Memes by phoenixrizin09 — injured worker, advocate, maker of 3mpwrApp. Share freely with credit.
           </p>

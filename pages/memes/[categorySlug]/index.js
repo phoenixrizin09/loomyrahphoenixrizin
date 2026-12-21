@@ -42,7 +42,13 @@ export default function CategoryPage({ memes, category }) {
   const permalink = (m) => `/memes/${m.category_slug}/${m.slug}/`;
 
   return (
-    <div style={{ minHeight: '100vh', background: '#050505', color: '#F3F0F8', fontFamily: 'system-ui, -apple-system, sans-serif' }}>
+    <div style={{
+      minHeight: '100vh',
+      background: '#050505',
+      color: '#F3F0F8',
+      fontFamily: 'system-ui, -apple-system, sans-serif',
+      padding: 'clamp(1rem, 4vw, 2rem)'
+    }}>
       <Head>
         <title>{category.label} — Memes — LOOMYRAH</title>
         <meta name="description" content={`${category.label} — ${memes.length} memes by phoenixrizin09. Creative resistance: memes as creative voice, social commentary, advocacy.`} />
@@ -50,13 +56,13 @@ export default function CategoryPage({ memes, category }) {
       <a href="#main-content" className="skip-link" style={{ position: 'absolute', top: '-100px', left: 0, background: '#42C8C1', color: '#050505', padding: '0.75rem 1.5rem', zIndex: 10000, borderRadius: '0 0 8px 8px', textDecoration: 'none', fontWeight: 'bold' }}>
         Skip to main content
       </a>
-      <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '2rem' }} id="main-content">
+      <div id="main-content">
         <nav style={{ marginBottom: '1rem' }}>
-          <Link href="/memes" style={{ color: '#56328A', textDecoration: 'none', marginRight: '1rem' }}>
+          <Link href="/memes" style={{ color: '#B99AEF', textDecoration: 'none', marginRight: '1rem' }}>
             ← All Memes
           </Link>
         </nav>
-        <h1 style={{ fontSize: 'clamp(2rem, 6vw, 4rem)', fontWeight: '900', marginBottom: '0.5rem', color: '#56328A', textAlign: 'center' }}>
+        <h1 style={{ fontSize: 'clamp(2rem, 6vw, 4rem)', fontWeight: '900', marginBottom: '0.5rem', color: '#B99AEF', textAlign: 'center' }}>
           {category.label}
         </h1>
         <p style={{ fontSize: 'clamp(1.25rem, 4vw, 1.75rem)', marginBottom: '2rem', color: '#D9B66F', fontWeight: '700', textAlign: 'center' }}>
@@ -116,7 +122,15 @@ export default function CategoryPage({ memes, category }) {
           )}
         </div>
 
-        <div style={{ maxWidth: '800px', margin: '3rem auto', padding: '2rem', background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(86, 50, 138, 0.2)', borderRadius: '15px', textAlign: 'left' }}>
+        <div style={{
+        maxWidth: '100%',
+        margin: '3rem auto',
+        padding: '2rem',
+        background: 'rgba(255,255,255,0.03)',
+        border: '1px solid rgba(86, 50, 138, 0.2)',
+        borderRadius: '15px',
+        textAlign: 'left'
+      }}>
           <p style={{ fontSize: '0.9rem', opacity: 0.85, lineHeight: 1.7, marginBottom: '1rem' }}>
             Memes by phoenixrizin09 — injured worker, advocate, maker of 3mpwrApp. Share freely with credit.
           </p>
