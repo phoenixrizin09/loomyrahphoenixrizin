@@ -6,14 +6,14 @@ export default function MapPage() {
     <div style={{
       minHeight: '100vh',
       background: 'linear-gradient(135deg, #050505 0%, #001a1a 50%, #050505 100%)',
-      color: '#e0f7fa',
+      color: '#F3F0F8',
       fontFamily: 'system-ui, -apple-system, sans-serif',
       padding: '2rem'
     }}>
       <div style={{ maxWidth: '1200px', margin: '0 auto' }} id="main-content">
         <Link href="/" style={{
           display: 'inline-block',
-          color: '#667eea',
+          color: '#56328A',
           textDecoration: 'none',
           marginBottom: '1rem',
           fontSize: '0.9rem'
@@ -27,12 +27,12 @@ export default function MapPage() {
             fontSize: 'clamp(2rem, 5vw, 3.5rem)',
             fontWeight: '900',
             marginBottom: '0.5rem',
-            background: 'linear-gradient(90deg, #4facfe 0%, #00f2fe 100%)',
+            background: 'linear-gradient(90deg, #56328A 0%, #56328A 100%)',
             WebkitBackgroundClip: 'text',
             WebkitTextFillColor: 'transparent',
             backgroundClip: 'text'
           }}>
-            Uns1L3nc3d Phoenix Rizin
+            LOOMYRAH
           </h1>
           <p style={{ fontSize: '1.2rem', opacity: 0.9, marginBottom: '0.5rem' }}>
             Injured Worker Resources & 3mpwrapp Hubs
@@ -75,7 +75,7 @@ export default function MapPage() {
             borderRadius: '15px',
             padding: '1.5rem'
           }}>
-            <h3 style={{ color: '#667eea', marginTop: 0, fontSize: '1.2rem' }}>🩹 Injured Workers</h3>
+            <h3 style={{ color: '#56328A', marginTop: 0, fontSize: '1.2rem' }}>🩹 Injured Workers</h3>
             <p style={{ color: '#ccc', fontSize: '0.9rem', lineHeight: '1.6' }}>
               WSIB offices, WSIAT hearing locations, injured worker support groups,
               and legal clinics across Ontario.
@@ -88,7 +88,7 @@ export default function MapPage() {
             borderRadius: '15px',
             padding: '1.5rem'
           }}>
-            <h3 style={{ color: '#667eea', marginTop: 0, fontSize: '1.2rem' }}>♿ Disability Advocates</h3>
+            <h3 style={{ color: '#56328A', marginTop: 0, fontSize: '1.2rem' }}>♿ Disability Advocates</h3>
             <p style={{ color: '#ccc', fontSize: '0.9rem', lineHeight: '1.6' }}>
               ODSP offices, disability rights organizations, independent living centres,
               and accessibility resource hubs.
@@ -101,7 +101,7 @@ export default function MapPage() {
             borderRadius: '15px',
             padding: '1.5rem'
           }}>
-            <h3 style={{ color: '#667eea', marginTop: 0, fontSize: '1.2rem' }}>👵 Seniors</h3>
+            <h3 style={{ color: '#56328A', marginTop: 0, fontSize: '1.2rem' }}>👵 Seniors</h3>
             <p style={{ color: '#ccc', fontSize: '0.9rem', lineHeight: '1.6' }}>
               Senior centres, elder care advocacy, pension offices, and aging-with-disability
               support networks across Canada.
@@ -114,7 +114,7 @@ export default function MapPage() {
             borderRadius: '15px',
             padding: '1.5rem'
           }}>
-            <h3 style={{ color: '#667eea', marginTop: 0, fontSize: '1.2rem' }}>🎨 Creative Resistance</h3>
+            <h3 style={{ color: '#56328A', marginTop: 0, fontSize: '1.2rem' }}>🎨 Creative Resistance</h3>
             <p style={{ color: '#ccc', fontSize: '0.9rem', lineHeight: '1.6' }}>
               Art collectives, meme-making workshops, storytelling events, and creative
               activism spaces connected to 3mpwrapp.
@@ -123,13 +123,13 @@ export default function MapPage() {
         </div>
 
         <div style={{
-          background: 'rgba(102, 126, 234, 0.1)',
-          border: '1px solid #667eea',
+          background: 'rgba(86, 50, 138, 0.1)',
+          border: '1px solid #56328A',
           borderRadius: '15px',
           padding: '2rem',
           marginBottom: '3rem'
         }}>
-          <h3 style={{ color: '#667eea', marginTop: 0, fontSize: '1.5rem' }}>🔗 Connect to 3mpwrapp</h3>
+          <h3 style={{ color: '#56328A', marginTop: 0, fontSize: '1.5rem' }}>🔗 Connect to 3mpwrapp</h3>
           <p style={{ color: '#ccc', lineHeight: '1.8', marginBottom: '1rem' }}>
             Every location on this map connects to at least one 3mpwrapp user base.
             Add your location or suggest a resource through the Contact page.

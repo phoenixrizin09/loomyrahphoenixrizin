@@ -6,14 +6,14 @@ export default function Bills() {
     <div style={{
       minHeight: '100vh',
       background: 'linear-gradient(135deg, #050505 0%, #001a1a 50%, #050505 100%)',
-      color: '#e0f7fa',
+      color: '#F3F0F8',
       fontFamily: 'system-ui, -apple-system, sans-serif',
       padding: '2rem'
     }}>
       <div style={{ maxWidth: '1200px', margin: '0 auto' }} id="main-content">
         <Link href="/" style={{
           display: 'inline-block',
-          color: '#667eea',
+          color: '#56328A',
           textDecoration: 'none',
           marginBottom: '1rem',
           fontSize: '0.9rem'
@@ -32,7 +32,7 @@ export default function Bills() {
             WebkitTextFillColor: 'transparent',
             backgroundClip: 'text'
           }}>
-            Uns1L3nc3d Phoenix Rizin
+            LOOMYRAH
           </h1>
           <p style={{ fontSize: '1.2rem', opacity: 0.9, marginBottom: '0.5rem' }}>
             Legislation Tracked by 3mpwrapp
@@ -51,11 +51,11 @@ export default function Bills() {
         }}>
           <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.9rem' }}>
             <thead>
-              <tr style={{ textAlign: 'left', borderBottom: '2px solid #667eea' }}>
-                <th style={{ padding: '1rem', color: '#667eea' }}>Bill / Policy</th>
-                <th style={{ padding: '1rem', color: '#667eea' }}>Status</th>
-                <th style={{ padding: '1rem', color: '#667eea' }}>User Bases Affected</th>
-                <th style={{ padding: '1rem', color: '#667eea' }}>Action</th>
+              <tr style={{ textAlign: 'left', borderBottom: '2px solid #56328A' }}>
+                <th style={{ padding: '1rem', color: '#56328A' }}>Bill / Policy</th>
+                <th style={{ padding: '1rem', color: '#56328A' }}>Status</th>
+                <th style={{ padding: '1rem', color: '#56328A' }}>User Bases Affected</th>
+                <th style={{ padding: '1rem', color: '#56328A' }}>Action</th>
               </tr>
             </thead>
             <tbody>
@@ -63,25 +63,25 @@ export default function Bills() {
                 <td style={{ padding: '1rem', color: '#fff', fontWeight: 'bold' }}>Bill 105</td>
                 <td style={{ padding: '1rem', color: '#ff8844' }}>Active</td>
                 <td style={{ padding: '1rem', color: '#ccc' }}>Injured Workers • Disability Advocates • Seniors</td>
-                <td style={{ padding: '1rem', color: '#667eea' }}>Contact MPP →</td>
+                <td style={{ padding: '1rem', color: '#56328A' }}>Contact MPP →</td>
               </tr>
               <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
                 <td style={{ padding: '1rem', color: '#fff', fontWeight: 'bold' }}>WSIB Claim Denial Policy</td>
-                <td style={{ padding: '1rem', color: '#ff4444' }}>Critical</td>
+                <td style={{ padding: '1rem', color: '#D9B66F' }}>Critical</td>
                 <td style={{ padding: '1rem', color: '#ccc' }}>Injured Workers • WSIB Claimants</td>
-                <td style={{ padding: '1rem', color: '#667eea' }}>File Appeal →</td>
+                <td style={{ padding: '1rem', color: '#56328A' }}>File Appeal →</td>
               </tr>
               <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
                 <td style={{ padding: '1rem', color: '#fff', fontWeight: 'bold' }}>ODSP Eligibility Changes</td>
                 <td style={{ padding: '1rem', color: '#ff8844' }}>Monitoring</td>
                 <td style={{ padding: '1rem', color: '#ccc' }}>Disability Advocates • Seniors</td>
-                <td style={{ padding: '1rem', color: '#667eea' }}>Ombudsman →</td>
+                <td style={{ padding: '1rem', color: '#56328A' }}>Ombudsman →</td>
               </tr>
               <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
                 <td style={{ padding: '1rem', color: '#fff', fontWeight: 'bold' }}>WSIAT Appeal Timelines</td>
                 <td style={{ padding: '1rem', color: '#ff8844' }}>Warning</td>
                 <td style={{ padding: '1rem', color: '#ccc' }}>Injured Workers</td>
-                <td style={{ padding: '1rem', color: '#667eea' }}>Legal Prep →</td>
+                <td style={{ padding: '1rem', color: '#56328A' }}>Legal Prep →</td>
               </tr>
             </tbody>
           </table>
@@ -134,12 +134,12 @@ export default function Bills() {
 
         <div style={{
           background: 'rgba(255, 68, 68, 0.05)',
-          border: '1px solid #ff4444',
+          border: '1px solid #D9B66F',
           borderRadius: '15px',
           padding: '2rem',
           marginBottom: '3rem'
         }}>
-          <h3 style={{ color: '#ff4444', marginTop: 0, fontSize: '1.5rem' }}>⚠️ Why This Matters</h3>
+          <h3 style={{ color: '#D9B66F', marginTop: 0, fontSize: '1.5rem' }}>⚠️ Why This Matters</h3>
           <p style={{ color: '#ccc', lineHeight: '1.8', marginBottom: '1rem' }}>
             Legislation directly impacts every 3mpwrapp user base. Track bills, take action, and connect
             with 3mpwrapp's advocacy tools to make your voice heard.

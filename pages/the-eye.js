@@ -189,7 +189,7 @@ export default function TheEye() {
         severity: 'info',
         category: 'flywheels',
         title: '3mpwrapp User Base Expansion',
-        description: 'Uns1L3nc3d Phoenix Rizin now connects to all 3mpwrapp user bases — injured workers, disability advocates, seniors, and creative resistance. Flywheel momentum building.',
+        description: 'LOOMYRAH now connects to all 3mpwrapp user bases — injured workers, disability advocates, seniors, and creative resistance. Flywheel momentum building.',
         action: 'Continue cross-linking all pages to 3mpwrapp. Add new user base content as it emerges.',
         timestamp: 'today',
         actionButtons: ['Add Content', 'Cross-Link Pages', 'Track Metrics']
@@ -220,7 +220,7 @@ export default function TheEye() {
 
   const getSeverityColor = (severity) => {
     const colors = {
-      critical: '#ff4444',
+      critical: '#D9B66F',
       high: '#ff8844',
       warning: '#ffcc44',
       info: '#44ccff'
@@ -232,7 +232,7 @@ export default function TheEye() {
     <div style={{
       minHeight: '100vh',
       background: 'linear-gradient(135deg, #050505 0%, #001a1a 50%, #050505 100%)',
-      color: '#e0f7fa',
+      color: '#F3F0F8',
       fontFamily: 'system-ui, -apple-system, sans-serif',
       padding: '2rem'
     }}>
@@ -269,7 +269,7 @@ export default function TheEye() {
             fontSize: 'clamp(2rem, 5vw, 3.5rem)',
             fontWeight: '900',
             marginBottom: '0.5rem',
-            background: 'linear-gradient(90deg, #4facfe 0%, #00f2fe 100%)',
+            background: 'linear-gradient(90deg, #56328A 0%, #56328A 100%)',
             WebkitBackgroundClip: 'text',
             WebkitTextFillColor: 'transparent',
             backgroundClip: 'text'
@@ -307,9 +307,9 @@ export default function TheEye() {
               style={{
                 padding: '0.75rem 1.5rem',
                 background: activeScope === scope.id 
-                  ? 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)'
+                  ? 'linear-gradient(135deg, #56328A 0%, #42C8C1 100%)'
                   : 'rgba(255,255,255,0.05)',
-                border: `2px solid ${activeScope === scope.id ? '#667eea' : '#333'}`,
+                border: `2px solid ${activeScope === scope.id ? '#56328A' : '#333'}`,
                 borderRadius: '25px',
                 color: 'white',
                 fontSize: '1rem',
@@ -340,9 +340,9 @@ export default function TheEye() {
                 background: activeCategory === cat.id 
                   ? 'rgba(79, 172, 254, 0.2)'
                   : 'rgba(255,255,255,0.03)',
-                border: `1px solid ${activeCategory === cat.id ? '#4facfe' : '#444'}`,
+                border: `1px solid ${activeCategory === cat.id ? '#56328A' : '#444'}`,
                 borderRadius: '20px',
-                color: activeCategory === cat.id ? '#4facfe' : '#888',
+                color: activeCategory === cat.id ? '#56328A' : '#888',
                 fontSize: '0.85rem',
                 cursor: 'pointer',
                 transition: 'all 0.3s'
@@ -362,7 +362,7 @@ export default function TheEye() {
               padding: '1rem 3rem',
               background: isScanning 
                 ? 'rgba(100,100,100,0.3)'
-                : 'linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)',
+                : 'linear-gradient(135deg, #56328A 0%, #56328A 100%)',
               border: 'none',
               borderRadius: '50px',
               color: 'white',
@@ -380,7 +380,7 @@ export default function TheEye() {
           <Link href="/target-acquisition" style={{
             display: 'inline-block',
             padding: '1rem 3rem',
-            background: 'linear-gradient(135deg, #ff4444 0%, #cc0000 100%)',
+            background: 'linear-gradient(135deg, #D9B66F 0%, #cc0000 100%)',
             border: 'none',
             borderRadius: '50px',
             color: 'white',
@@ -402,13 +402,13 @@ export default function TheEye() {
           margin: '3rem auto',
           padding: '1.5rem',
           background: 'rgba(255, 68, 68, 0.1)',
-          border: '2px solid #ff4444',
+          border: '2px solid #D9B66F',
           borderRadius: '15px'
         }}>
           <h2 style={{
             fontSize: '1.5rem',
             marginBottom: '1rem',
-            color: '#ff4444',
+            color: '#D9B66F',
             display: 'flex',
             alignItems: 'center',
             gap: '0.5rem'
@@ -431,7 +431,7 @@ export default function TheEye() {
                 }}
               >
                 <span>
-                  <strong style={{ color: '#ff4444' }}>{log.action}</strong>
+                  <strong style={{ color: '#D9B66F' }}>{log.action}</strong>
                   <span style={{ color: '#888' }}> → {log.target}</span>
                 </span>
                 <span style={{ color: '#666', fontSize: '0.8rem' }}>{log.time}</span>
@@ -455,7 +455,7 @@ export default function TheEye() {
           <h2 style={{
             fontSize: '1.5rem',
             marginBottom: '1.5rem',
-            color: '#4facfe'
+            color: '#56328A'
           }}>
             ⚡ Core Capabilities
           </h2>
@@ -477,7 +477,7 @@ export default function TheEye() {
                 onClick={() => setExpandedCapability(expandedCapability === idx ? null : idx)}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.background = 'rgba(79, 172, 254, 0.1)';
-                  e.currentTarget.style.borderColor = '#4facfe';
+                  e.currentTarget.style.borderColor = '#56328A';
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.background = 'rgba(255,255,255,0.03)';
@@ -511,7 +511,7 @@ export default function TheEye() {
                     paddingTop: '1rem',
                     borderTop: '1px solid #333'
                   }}>
-                    <p style={{ color: '#4facfe', fontSize: '0.85rem', fontWeight: 'bold', marginBottom: '0.5rem' }}>
+                    <p style={{ color: '#56328A', fontSize: '0.85rem', fontWeight: 'bold', marginBottom: '0.5rem' }}>
                       TACTICAL EXAMPLES:
                     </p>
                     <ul style={{ margin: 0, paddingLeft: '1.5rem', color: '#aaa', fontSize: '0.85rem' }}>
@@ -553,7 +553,7 @@ export default function TheEye() {
             <h2 style={{
               fontSize: '1.5rem',
               marginBottom: '1.5rem',
-              color: '#4facfe'
+              color: '#56328A'
             }}>
               🎯 Active Insights - {scopes.find(s => s.id === activeScope)?.name}
             </h2>
@@ -628,9 +628,9 @@ export default function TheEye() {
                     padding: '1rem',
                     background: 'rgba(79, 172, 254, 0.1)',
                     borderRadius: '10px',
-                    borderLeft: '3px solid #4facfe'
+                    borderLeft: '3px solid #56328A'
                   }}>
-                    <strong style={{ color: '#4facfe' }}>⚡ Recommended Action:</strong>
+                    <strong style={{ color: '#56328A' }}>⚡ Recommended Action:</strong>
                     <p style={{ margin: '0.5rem 0', color: '#ccc' }}>
                       {insight.action}
                     </p>
@@ -648,7 +648,7 @@ export default function TheEye() {
                             onClick={() => handleAction(btnText, insight.title)}
                             style={{
                               padding: '0.5rem 1rem',
-                              background: 'linear-gradient(135deg, #ff4444 0%, #cc0000 100%)',
+                              background: 'linear-gradient(135deg, #D9B66F 0%, #cc0000 100%)',
                               border: 'none',
                               borderRadius: '20px',
                               color: 'white',

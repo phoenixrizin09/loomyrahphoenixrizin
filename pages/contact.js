@@ -15,31 +15,53 @@ export default function Contact() {
     <div style={{
       minHeight: '100vh',
       background: 'linear-gradient(135deg, #050505 0%, #001a1a 50%, #050505 100%)',
-      color: '#e0f7fa',
+      color: '#F3F0F8',
       fontFamily: 'system-ui, -apple-system, sans-serif',
       padding: '2rem'
     }}>
       <div style={{ maxWidth: '800px', margin: '0 auto' }} id="main-content">
         <Header active="/contact" />
 
-        <Link href="/" style={{ color: '#667eea', textDecoration: 'none', marginBottom: '2rem', display: 'inline-block' }}>
+        <Link href="/" style={{ color: '#56328A', textDecoration: 'none', marginBottom: '2rem', display: 'inline-block' }}>
           ← Back to Home
         </Link>
 
-        <h1 style={{ fontSize: '3rem', marginBottom: '1rem' }}>Uns1L3nc3d Phoenix Rizin</h1>
-        <p style={{ fontSize: '1.2rem', marginBottom: '3rem', opacity: 0.9 }}>
-          Have a story to share? Want to collaborate? Reach out to us.
-        </p>
+        <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
+          <div style={{ fontSize: '4rem', marginBottom: '0.5rem' }}>📧</div>
+          <h1 style={{
+            fontSize: 'clamp(2rem, 6vw, 4rem)',
+            fontWeight: '900',
+            marginBottom: '1rem',
+            color: '#56328A'
+          }}>
+            Connect with LOOMYRAH
+          </h1>
+          <p style={{ fontSize: 'clamp(1.25rem, 4vw, 1.75rem)', marginBottom: '1rem', color: '#56328A', fontWeight: '700' }}>
+            Connect & Contribute
+          </p>
+        </div>
+
         <div style={{
-          background: 'rgba(102, 126, 234, 0.1)',
-          border: '1px solid #667eea',
+          maxWidth: '800px',
+          margin: '0 auto 2rem',
+          lineHeight: 1.9,
+          color: '#B99AEF',
+          textAlign: 'left'
+        }}>
+          <p>LOOMYRAH is an evolving platform, and meaningful conversations grow when people participate.</p>
+          <p>We welcome inquiries, topic suggestions, collaboration proposals, interview requests, personal stories, creative contributions and constructive feedback.</p>
+          <p>Whether you have an experience to share, an issue worth exploring or an idea that could contribute to meaningful discussion, we'd love to hear from you.</p>
+        </div>
+        <div style={{
+          background: 'rgba(86, 50, 138, 0.1)',
+          border: '1px solid #56328A',
           borderRadius: '15px',
           padding: '1.5rem',
           marginBottom: '2rem'
         }}>
-          <p style={{ margin: 0, color: '#667eea', fontWeight: 'bold', marginBottom: '0.5rem' }}>🔗 Connected to 3mpwrapp</p>
+          <p style={{ margin: 0, color: '#56328A', fontWeight: 'bold', marginBottom: '0.5rem' }}>🔗 Sister Project: 3mpwrapp</p>
           <p style={{ margin: 0, color: '#ccc', fontSize: '0.95rem' }}>
-            This site is the creative & awareness extension of <strong>3mpwrapp</strong> — the justice workflow app
+            This site is a sister project of <strong>3mpwrapp</strong> — the justice workflow app
             for injured workers and persons with disabilities. Every page connects to all 3mpwrapp user bases:
             injured workers, disability advocates, seniors, and creative resistance.
           </p>
@@ -47,8 +69,8 @@ export default function Contact() {
             display: 'inline-block',
             marginTop: '1rem',
             padding: '0.75rem 1.5rem',
-            background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
-            border: '2px solid #667eea',
+            background: 'linear-gradient(135deg, #56328A 0%, #42C8C1 100%)',
+            border: '2px solid #56328A',
             borderRadius: '50px',
             color: 'white',
             textDecoration: 'none',
@@ -57,6 +79,107 @@ export default function Contact() {
           }}>
             Visit 3mpwrapp →
           </a>
+        </div>
+
+        <h2 style={{ color: '#56328A', marginTop: 0, fontSize: '1.75rem', marginBottom: '1.5rem' }}>
+          Possible Submissions
+        </h2>
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+          gap: '1.5rem',
+          marginBottom: '2rem'
+        }}>
+          <div style={{
+            padding: '1.5rem',
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(66, 200, 193, 0.2)',
+            borderRadius: '12px'
+          }}>
+            <p style={{ fontSize: '0.9rem', opacity: 0.85, lineHeight: 1.6, margin: 0 }}>
+              Personal stories and lived experiences.
+            </p>
+          </div>
+          <div style={{
+            padding: '1.5rem',
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(66, 200, 193, 0.2)',
+            borderRadius: '12px'
+          }}>
+            <p style={{ fontSize: '0.9rem', opacity: 0.85, lineHeight: 1.6, margin: 0 }}>
+              Articles and opinion pieces.
+            </p>
+          </div>
+          <div style={{
+            padding: '1.5rem',
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(66, 200, 193, 0.2)',
+            borderRadius: '12px'
+          }}>
+            <p style={{ fontSize: '0.9rem', opacity: 0.85, lineHeight: 1.6, margin: 0 }}>
+              Interview and guest suggestions.
+            </p>
+          </div>
+          <div style={{
+            padding: '1.5rem',
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(66, 200, 193, 0.2)',
+            borderRadius: '12px'
+          }}>
+            <p style={{ fontSize: '0.9rem', opacity: 0.85, lineHeight: 1.6, margin: 0 }}>
+              Research and resource recommendations.
+            </p>
+          </div>
+          <div style={{
+            padding: '1.5rem',
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(66, 200, 193, 0.2)',
+            borderRadius: '12px'
+          }}>
+            <p style={{ fontSize: '0.9rem', opacity: 0.85, lineHeight: 1.6, margin: 0 }}>
+              Creative work and awareness graphics.
+            </p>
+          </div>
+          <div style={{
+            padding: '1.5rem',
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(66, 200, 193, 0.2)',
+            borderRadius: '12px'
+          }}>
+            <p style={{ fontSize: '0.9rem', opacity: 0.85, lineHeight: 1.6, margin: 0 }}>
+              Accessibility feedback.
+            </p>
+          </div>
+          <div style={{
+            padding: '1.5rem',
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(66, 200, 193, 0.2)',
+            borderRadius: '12px'
+          }}>
+            <p style={{ fontSize: '0.9rem', opacity: 0.85, lineHeight: 1.6, margin: 0 }}>
+              Collaboration proposals.
+            </p>
+          </div>
+        </div>
+
+        <div style={{
+          maxWidth: '800px',
+          margin: '0 auto 2rem',
+          padding: '1.5rem',
+          background: 'rgba(255,255,255,0.03)',
+          border: '1px solid rgba(66, 200, 193, 0.2)',
+          borderRadius: '12px',
+          lineHeight: 1.7,
+          color: '#B99AEF',
+          fontSize: '0.9rem'
+        }}>
+          <p style={{ marginBottom: '0.5rem' }}>
+            Please do not submit confidential personal information, medical records or identifying details
+            about another person without appropriate permission.
+          </p>
+          <p style={{ marginBottom: '0', fontWeight: '600' }}>
+            Your perspective matters. Let's make room for the conversations that matter.
+          </p>
         </div>
 
         {!submitted ? (
@@ -95,7 +218,7 @@ export default function Contact() {
 
             <button type="submit" style={{
               padding: '1rem 2rem',
-              background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+              background: 'linear-gradient(135deg, #56328A 0%, #42C8C1 100%)',
               border: 'none',
               borderRadius: '50px',
               color: 'white',
@@ -109,7 +232,7 @@ export default function Contact() {
           </form>
         ) : (
           <div style={{ background: 'rgba(0,0,0,0.3)', padding: '3rem', borderRadius: '15px', textAlign: 'center' }}>
-            <h2 style={{ fontSize: '2rem', marginBottom: '1rem', color: '#667eea' }}>Message Sent!</h2>
+            <h2 style={{ fontSize: '2rem', marginBottom: '1rem', color: '#56328A' }}>Message Sent!</h2>
             <p>We'll get back to you soon. In solidarity.</p>
           </div>
         )}
@@ -121,8 +244,8 @@ export default function Contact() {
 const inputStyle = {
   width: '100%',
   padding: '0.8rem',
-  background: '#0f3460',
-  border: '2px solid #667eea',
+  background: '#2a1a40',
+  border: '2px solid #56328A',
   borderRadius: '8px',
   color: 'white',
   fontSize: '1rem',

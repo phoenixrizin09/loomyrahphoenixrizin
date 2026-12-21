@@ -99,7 +99,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "C:\\Users\\bookw\\OneDrive\\Desktop\\injured workers unite\\1-InjuredWorkersUnite",
+    "outputFileTracingRoot": "C:\\Users\\HP",
     "experimental": {
       "useSkewCookie": false,
       "cacheLife": {
@@ -158,7 +158,7 @@
       "middlewarePrefetch": "flexible",
       "optimisticClientCache": true,
       "manualClientBasePath": false,
-      "cpus": 3,
+      "cpus": 11,
       "memoryBasedWorkersCount": false,
       "imgOptConcurrency": null,
       "imgOptTimeoutInSeconds": 7,
@@ -288,11 +288,11 @@
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.js",
     "turbopack": {
-      "root": "C:\\Users\\bookw\\OneDrive\\Desktop\\injured workers unite\\1-InjuredWorkersUnite"
+      "root": "C:\\Users\\HP"
     }
   },
-  "appDir": "C:\\Users\\bookw\\OneDrive\\Desktop\\injured workers unite\\1-InjuredWorkersUnite",
-  "relativeAppDir": "",
+  "appDir": "C:\\Users\\HP\\repos\\InjuredWorkersUnite",
+  "relativeAppDir": "repos\\InjuredWorkersUnite",
   "files": [
     ".next\\routes-manifest.json",
     ".next\\server\\pages-manifest.json",

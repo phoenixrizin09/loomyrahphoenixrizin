@@ -10,41 +10,49 @@ export default function Document() {
           src="https://static.cloudflareinsights.com/beacon.min.js"
           data-cf-beacon='{"token": "YOUR_CLOUDFLARE_MEASUREMENT_TOKEN_HERE"}'
         ></script>
+        <meta name="description" content="LOOMYRAH is an independent platform exploring uncomfortable truths, breaking stigmas, challenging systemic injustice, amplifying overlooked voices and promoting compassion, justice, accessibility and accountability." />
         <style jsx>{`
           :root {
             --bg-color: #050505;
-            --text-color: #e0f7fa;
-            --accent-color: #00f2fe;
-            --accent-color-2: #39ff14;
+            --text-color: #F3F0F8;
+            --accent-color: #56328A;
+            --accent-color-2: #42C8C1;
+            --accent-color-3: #B99AEF;
+            --accent-color-4: #D9B66F;
             --surface-color: rgba(255, 255, 255, 0.05);
-            --border-color: rgba(0, 242, 254, 0.3);
-            --focus-color: #39ff14;
+            --border-color: rgba(66, 200, 193, 0.3);
+            --focus-color: #42C8C1;
           }
 
           [data-theme="light"] {
             --bg-color: #ffffff;
-            --text-color: #1a1a2e;
-            --accent-color: #0066cc;
-            --accent-color-2: #00aa00;
+            --text-color: #050505;
+            --accent-color: #56328A;
+            --accent-color-2: #42C8C1;
+            --accent-color-3: #B99AEF;
+            --accent-color-4: #D9B66F;
             --surface-color: rgba(0, 0, 0, 0.05);
-            --border-color: rgba(0, 102, 204, 0.3);
-            --focus-color: #0066cc;
+            --border-color: rgba(86, 50, 138, 0.3);
+            --focus-color: #56328A;
           }
 
           [data-theme="high-contrast"] {
             --bg-color: #000000;
-            --text-color: #ffffff;
-            --accent-color: #ffff00;
-            --accent-color-2: #ff00ff;
+            --text-color: #F3F0F8;
+            --accent-color: #D9B66F;
+            --accent-color-2: #B99AEF;
+            --accent-color-3: #42C8C1;
+            --accent-color-4: #56328A;
             --surface-color: #000000;
             --border-color: #ffffff;
-            --focus-color: #ffff00;
+            --focus-color: #D9B66F;
           }
 
           html {
             background-color: var(--bg-color);
             color: var(--text-color);
             line-height: 1.6;
+            font-family: 'system-ui', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
           }
 
           body {
@@ -52,6 +60,7 @@ export default function Document() {
             color: var(--text-color);
             margin: 0;
             padding: 0;
+            font-family: 'system-ui', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
           }
 
           * {

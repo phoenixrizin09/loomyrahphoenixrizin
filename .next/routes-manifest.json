@@ -27,16 +27,106 @@
       "namedRegex": "^/(?:/)?$"
     },
     {
+      "page": "/about",
+      "regex": "^/about(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/about(?:/)?$"
+    },
+    {
+      "page": "/bills",
+      "regex": "^/bills(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/bills(?:/)?$"
+    },
+    {
+      "page": "/blog",
+      "regex": "^/blog(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog(?:/)?$"
+    },
+    {
+      "page": "/community",
+      "regex": "^/community(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/community(?:/)?$"
+    },
+    {
       "page": "/contact",
       "regex": "^/contact(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/contact(?:/)?$"
     },
     {
-      "page": "/memetic-embassy",
-      "regex": "^/memetic\\-embassy(?:/)?$",
+      "page": "/creative-resistance",
+      "regex": "^/creative\\-resistance(?:/)?$",
       "routeKeys": {},
-      "namedRegex": "^/memetic\\-embassy(?:/)?$"
+      "namedRegex": "^/creative\\-resistance(?:/)?$"
+    },
+    {
+      "page": "/map",
+      "regex": "^/map(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/map(?:/)?$"
+    },
+    {
+      "page": "/memes",
+      "regex": "^/memes(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/memes(?:/)?$"
+    },
+    {
+      "page": "/reports",
+      "regex": "^/reports(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/reports(?:/)?$"
+    },
+    {
+      "page": "/target-acquisition",
+      "regex": "^/target\\-acquisition(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/target\\-acquisition(?:/)?$"
+    },
+    {
+      "page": "/templates",
+      "regex": "^/templates(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/templates(?:/)?$"
+    },
+    {
+      "page": "/the-change-lab",
+      "regex": "^/the\\-change\\-lab(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/the\\-change\\-lab(?:/)?$"
+    },
+    {
+      "page": "/the-dispatches",
+      "regex": "^/the\\-dispatches(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/the\\-dispatches(?:/)?$"
+    },
+    {
+      "page": "/the-eye",
+      "regex": "^/the\\-eye(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/the\\-eye(?:/)?$"
+    },
+    {
+      "page": "/the-observatory",
+      "regex": "^/the\\-observatory(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/the\\-observatory(?:/)?$"
+    },
+    {
+      "page": "/uncomfortable-truths",
+      "regex": "^/uncomfortable\\-truths(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/uncomfortable\\-truths(?:/)?$"
+    },
+    {
+      "page": "/voices-perspectives",
+      "regex": "^/voices\\-perspectives(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/voices\\-perspectives(?:/)?$"
     }
   ],
   "dataRoutes": [],

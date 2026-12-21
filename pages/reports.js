@@ -6,7 +6,7 @@ export default function Reports() {
     <div style={{
       minHeight: '100vh',
       background: 'linear-gradient(135deg, #050505 0%, #001a1a 50%, #050505 100%)',
-      color: '#e0f7fa',
+      color: '#F3F0F8',
       fontFamily: 'system-ui, -apple-system, sans-serif',
       padding: '2rem'
     }}>
@@ -33,12 +33,12 @@ export default function Reports() {
             fontSize: 'clamp(2rem, 5vw, 3.5rem)',
             fontWeight: '900',
             marginBottom: '0.5rem',
-            background: 'linear-gradient(90deg, #4facfe 0%, #00f2fe 100%)',
+            background: 'linear-gradient(90deg, #56328A 0%, #56328A 100%)',
             WebkitBackgroundClip: 'text',
             WebkitTextFillColor: 'transparent',
             backgroundClip: 'text'
           }}>
-            Uns1L3nc3d Phoenix Rizin
+            LOOMYRAH
           </h1>
           <p style={{ fontSize: '1.2rem', color: '#888', marginBottom: '0.5rem' }}>
             3mpwrapp Activity & Accountability Reports
@@ -60,7 +60,7 @@ export default function Reports() {
             borderRadius: '15px',
             padding: '1.5rem'
           }}>
-            <h3 style={{ color: '#4facfe', marginTop: 0, fontSize: '1.3rem' }}>👁️ The Eye Reports</h3>
+            <h3 style={{ color: '#56328A', marginTop: 0, fontSize: '1.3rem' }}>👁️ The Eye Reports</h3>
             <p style={{ color: '#ccc', fontSize: '0.95rem', lineHeight: '1.6' }}>
               What 3mpwrapp is doing right now — app updates, deployments, user base growth,
               and systemic pattern detection across all 3mpwrapp user bases.
@@ -79,7 +79,7 @@ export default function Reports() {
             borderRadius: '15px',
             padding: '1.5rem'
           }}>
-            <h3 style={{ color: '#4facfe', marginTop: 0, fontSize: '1.3rem' }}>🌀 Flywheel Reports</h3>
+            <h3 style={{ color: '#56328A', marginTop: 0, fontSize: '1.3rem' }}>🌀 Flywheel Reports</h3>
             <p style={{ color: '#ccc', fontSize: '0.95rem', lineHeight: '1.6' }}>
               How 3mpwrapp's flywheels work across every user base — mutual aid, creative resistance,
               and awareness building that compounds over time.
@@ -92,7 +92,7 @@ export default function Reports() {
             borderRadius: '15px',
             padding: '1.5rem'
           }}>
-            <h3 style={{ color: '#ff4444', marginTop: 0, fontSize: '1.3rem' }}>⚠️ Exposures</h3>
+            <h3 style={{ color: '#D9B66F', marginTop: 0, fontSize: '1.3rem' }}>⚠️ Exposures</h3>
             <p style={{ color: '#ccc', fontSize: '0.95rem', lineHeight: '1.6' }}>
               Where systems fall short — lack of justice, accountability failures, and accessibility
               gaps across all 3mpwrapp user bases.
@@ -105,7 +105,7 @@ export default function Reports() {
             borderRadius: '15px',
             padding: '1.5rem'
           }}>
-            <h3 style={{ color: '#4facfe', marginTop: 0, fontSize: '1.3rem' }}>📊 Accountability & Accessibility</h3>
+            <h3 style={{ color: '#56328A', marginTop: 0, fontSize: '1.3rem' }}>📊 Accountability & Accessibility</h3>
             <p style={{ color: '#ccc', fontSize: '0.95rem', lineHeight: '1.6' }}>
               Who's being held accountable, who isn't, and where accessibility is failing —
               documented across every 3mpwrapp community.
@@ -115,12 +115,12 @@ export default function Reports() {
 
         <div style={{
           background: 'rgba(255, 68, 68, 0.05)',
-          border: '1px solid #ff4444',
+          border: '1px solid #D9B66F',
           borderRadius: '15px',
           padding: '2rem',
           marginBottom: '3rem'
         }}>
-          <h3 style={{ color: '#ff4444', marginTop: 0, fontSize: '1.5rem' }}>🎯 All 3mpwrapp User Bases</h3>
+          <h3 style={{ color: '#D9B66F', marginTop: 0, fontSize: '1.5rem' }}>🎯 All 3mpwrapp User Bases</h3>
           <p style={{ color: '#ccc', lineHeight: '1.8', marginBottom: '1rem' }}>
             This site reports on every 3mpwrapp user base:
           </p>

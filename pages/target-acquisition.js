@@ -119,7 +119,7 @@ export default function TargetAcquisition() {
 
   const getThreatColor = (threat) => {
     const colors = {
-      'Critical': '#ff4444',
+      'Critical': '#D9B66F',
       'High': '#ff8844',
       'Medium': '#ffcc44',
       'Low': '#44ff88'
@@ -131,7 +131,7 @@ export default function TargetAcquisition() {
     <div style={{
       minHeight: '100vh',
       background: 'linear-gradient(135deg, #050505 0%, #001a1a 50%, #050505 100%)',
-      color: '#e0f7fa',
+      color: '#F3F0F8',
       fontFamily: 'system-ui, -apple-system, sans-serif',
       padding: '2rem'
     }}>
@@ -139,7 +139,7 @@ export default function TargetAcquisition() {
       <div style={{ maxWidth: '1400px', margin: '0 auto' }} id="main-content">
         <Link href="/the-eye" style={{
           display: 'inline-block',
-          color: '#ff4444',
+          color: '#D9B66F',
           textDecoration: 'none',
           marginBottom: '1rem',
           fontSize: '0.9rem'
@@ -153,9 +153,9 @@ export default function TargetAcquisition() {
             fontSize: 'clamp(2rem, 5vw, 3rem)',
             fontWeight: '900',
             marginBottom: '0.5rem',
-            color: '#ff4444'
+            color: '#D9B66F'
           }}>
-            Uns1L3nc3d Phoenix Rizin
+            LOOMYRAH
           </h1>
           <p style={{ color: '#888', fontSize: '1.1rem' }}>
             Identify. Track. Dismantle. — Targets connected to all 3mpwrapp user bases
@@ -168,10 +168,10 @@ export default function TargetAcquisition() {
             marginBottom: '3rem',
             padding: '2rem',
             background: 'rgba(255, 68, 68, 0.1)',
-            border: '2px solid #ff4444',
+            border: '2px solid #D9B66F',
             borderRadius: '15px'
           }}>
-            <h2 style={{ fontSize: '1.5rem', marginBottom: '1.5rem', color: '#ff4444' }}>
+            <h2 style={{ fontSize: '1.5rem', marginBottom: '1.5rem', color: '#D9B66F' }}>
               🔴 ACTIVE TARGETS ({trackingList.length})
             </h2>
             <div style={{ display: 'grid', gap: '1rem' }}>
@@ -184,7 +184,7 @@ export default function TargetAcquisition() {
                 }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'start' }}>
                     <div>
-                      <h3 style={{ margin: '0 0 0.5rem 0', color: '#ff4444' }}>{target.name}</h3>
+                      <h3 style={{ margin: '0 0 0.5rem 0', color: '#D9B66F' }}>{target.name}</h3>
                       <p style={{ margin: 0, color: '#888', fontSize: '0.9rem' }}>
                         {target.category} • Added: {target.addedDate}
                       </p>
@@ -212,7 +212,7 @@ export default function TargetAcquisition() {
               <h2 style={{
                 fontSize: '1.8rem',
                 marginBottom: '1rem',
-                color: '#ff4444',
+                color: '#D9B66F',
                 display: 'flex',
                 alignItems: 'center',
                 gap: '0.5rem'
@@ -261,7 +261,7 @@ export default function TargetAcquisition() {
                         }}
                         style={{
                           padding: '0.5rem 1rem',
-                          background: '#ff4444',
+                          background: '#D9B66F',
                           border: 'none',
                           borderRadius: '20px',
                           color: 'white',
@@ -319,10 +319,10 @@ export default function TargetAcquisition() {
                           padding: '1.5rem',
                           background: 'rgba(255, 68, 68, 0.1)',
                           borderRadius: '10px',
-                          border: '1px solid #ff4444'
+                          border: '1px solid #D9B66F'
                         }}>
                           <h4 style={{
-                            color: '#ff4444',
+                            color: '#D9B66F',
                             fontSize: '1rem',
                             marginBottom: '1rem',
                             display: 'flex',
@@ -341,7 +341,7 @@ export default function TargetAcquisition() {
                                 key={i}
                                 style={{
                                   padding: '0.75rem',
-                                  background: 'linear-gradient(135deg, #ff4444 0%, #cc0000 100%)',
+                                  background: 'linear-gradient(135deg, #D9B66F 0%, #cc0000 100%)',
                                   border: 'none',
                                   borderRadius: '10px',
                                   color: 'white',
@@ -376,7 +376,7 @@ export default function TargetAcquisition() {
           marginTop: '3rem',
           padding: '2rem',
           background: 'rgba(255, 68, 68, 0.05)',
-          border: '1px solid #ff4444',
+          border: '1px solid #D9B66F',
           borderRadius: '15px',
           textAlign: 'center'
         }}>

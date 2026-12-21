@@ -18,7 +18,7 @@ export default function Blog() {
     {
       title: 'My Memes, My Rules',
       date: 'Dec 8, 2026',
-      excerpt: 'Why I refuse the "denial squad" framing and create my own memes. Personal creative resistance spanning every 3mpwrapp user base.',
+      excerpt: 'Why I create my own memes. Personal creative resistance spanning every 3mpwrapp user base.',
       href: '/blog/memes-my-rules',
     },
     {
@@ -33,7 +33,7 @@ export default function Blog() {
     <div style={{
       minHeight: '100vh',
       background: 'linear-gradient(135deg, #050505 0%, #001a1a 50%, #050505 100%)',
-      color: '#e0f7fa',
+      color: '#F3F0F8',
       fontFamily: 'system-ui, -apple-system, sans-serif',
       padding: '2rem'
     }}>
@@ -46,7 +46,7 @@ export default function Blog() {
             fontSize: 'clamp(2rem, 5vw, 3.5rem)',
             fontWeight: '900',
             marginBottom: '0.5rem',
-            background: 'linear-gradient(90deg, #4facfe 0%, #00f2fe 100%)',
+            background: 'linear-gradient(90deg, #56328A 0%, #56328A 100%)',
             WebkitBackgroundClip: 'text',
             WebkitTextFillColor: 'transparent',
             backgroundClip: 'text',
@@ -78,7 +78,7 @@ export default function Blog() {
                 <Link href={post.href} style={{
                   fontSize: '1.4rem',
                   fontWeight: '800',
-                  color: '#4facfe',
+                  color: '#56328A',
                   textDecoration: 'none',
                   marginBottom: '0.25rem',
                   display: 'block',
@@ -89,7 +89,7 @@ export default function Blog() {
                   {post.date}
                 </span>
               </div>
-              <p style={{ color: '#b8c2d9', fontSize: '0.95rem', lineHeight: '1.7', margin: 0 }}>
+              <p style={{ color: '#B99AEF', fontSize: '0.95rem', lineHeight: '1.7', margin: 0 }}>
                 {post.excerpt}
               </p>
             </div>
@@ -99,15 +99,15 @@ export default function Blog() {
         <div style={{
           marginTop: '3rem',
           padding: '2rem',
-          background: 'rgba(102, 126, 234, 0.08)',
-          border: '1px solid rgba(102, 126, 234, 0.2)',
+          background: 'rgba(86, 50, 138, 0.08)',
+          border: '1px solid rgba(86, 50, 138, 0.2)',
           borderRadius: '15px',
           textAlign: 'center',
         }}>
-          <p style={{ color: '#667eea', fontWeight: 'bold', marginBottom: '0.5rem', fontSize: '0.9rem' }}>
+          <p style={{ color: '#56328A', fontWeight: 'bold', marginBottom: '0.5rem', fontSize: '0.9rem' }}>
             More posts coming
           </p>
-          <p style={{ color: '#b8c2d9', fontSize: '0.9rem', margin: 0 }}>
+          <p style={{ color: '#B99AEF', fontSize: '0.9rem', margin: 0 }}>
             New posts added as actions are taken and lessons are learned across all 3mpwrapp user bases.
           </p>
         </div>
