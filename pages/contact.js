@@ -6,6 +6,7 @@ import { useState } from 'react';
 export default function Contact() {
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
   const [submitted, setSubmitted] = useState(false);
+  const [showEmail, setShowEmail] = useState(false);
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -186,6 +187,71 @@ export default function Contact() {
           <p style={{ marginBottom: '0', fontWeight: '600' }}>
             Your perspective matters. Let's make room for the conversations that matter.
           </p>
+        </div>
+
+        {/* Support LOOMYRAH — E-Transfer */}
+        <div style={{
+          maxWidth: '800px',
+          margin: '0 auto 3rem',
+          padding: '2rem',
+          background: 'linear-gradient(135deg, rgba(86, 50, 138, 0.15) 0%, rgba(66, 200, 193, 0.1) 100%)',
+          border: '2px solid #56328A',
+          borderRadius: '15px',
+          textAlign: 'center'
+        }}>
+          <div style={{ fontSize: '3rem', marginBottom: '1rem' }}>💝</div>
+          <h2 style={{ color: '#B99AEF', marginTop: 0, marginBottom: '1rem', fontSize: '1.75rem' }}>Support LOOMYRAH</h2>
+          <p style={{ marginBottom: '1rem', fontSize: '1rem', opacity: 0.9 }}>
+            Tips and gifts support LOOMYRAH's activism, creative resistance, and research work — not 3mpwrapp.
+          </p>
+
+          <div style={{
+            background: 'rgba(0,0,0,0.3)',
+            border: '1px solid rgba(66, 200, 193, 0.3)',
+            borderRadius: '8px',
+            padding: '1.25rem',
+            marginBottom: '1rem',
+            display: 'inline-block',
+            minWidth: '260px'
+          }}>
+            <p style={{ margin: 0, color: '#42C8C1', fontSize: '0.85rem', fontWeight: '600', textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '0.5rem' }}>
+              E-Transfer email
+            </p>
+            <button onClick={() => setShowEmail(!showEmail)} style={{
+              background: 'transparent',
+              border: '1px solid #42C8C1',
+              color: '#42C8C1',
+              borderRadius: '6px',
+              padding: '0.6rem 1rem',
+              fontSize: '1rem',
+              cursor: 'pointer',
+              fontFamily: 'monospace',
+              textDecoration: 'none'
+            }}>
+              {showEmail ? 'bookwormliss@hotmail.com' : 'Reveal email'}
+            </button>
+            {showEmail && (
+              <p style={{ margin: '0.5rem 0 0', color: '#B99AEF', fontSize: '0.85rem', fontStyle: 'italic' }}>
+                Use Interac e-Transfer. No security question needed — auto-deposit.
+              </p>
+            )}
+          </div>
+
+          <div style={{
+            background: 'rgba(0,0,0,0.2)',
+            borderRadius: '8px',
+            padding: '1rem',
+            marginTop: '1rem'
+          }}>
+            <p style={{ margin: 0, color: '#D9B66F', fontSize: '0.85rem', lineHeight: 1.5, fontWeight: '600' }}>
+              ⚠️ Tips / gifts only — not a charitable donation. No tax receipt issued.
+            </p>
+            <p style={{ margin: '0.5rem 0 0', color: '#B99AEF', fontSize: '0.85rem', lineHeight: 1.5 }}>
+              LOOMYRAH is not a registered charity or non-profit. Gifts are personal support for
+              PhoenixRizin09's creative and advocacy work. They are not connected to 3mpwrapp,
+              are not tax-deductible, and do not provide any goods or services in return.
+            </p>
+          </div>
         </div>
 
         {!submitted ? (
