@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import ThemeToggle from './ThemeToggle';
 
 export default function Header({ active }) {
@@ -18,18 +18,10 @@ export default function Header({ active }) {
   ];
 
   const [menuOpen, setMenuOpen] = useState(false);
-  const [isMobile, setIsMobile] = useState(false);
-
-  useEffect(() => {
-    const check = () => setIsMobile(window.innerWidth <= 767);
-    check();
-    window.addEventListener('resize', check);
-    return () => window.removeEventListener('resize', check);
-  }, []);
 
   return (
     <>
-      <style jsx>{`
+      <style jsx global>{`
         .loomyrah-header {
           position: sticky;
           top: 0;
@@ -83,7 +75,7 @@ export default function Header({ active }) {
           text-shadow: 0 0 10px rgba(66, 200, 193, 0.5);
           min-width: 44px;
           display: flex;
-          align-items: center;
+          alignItems: center;
         }
         .desktop-nav {
           display: flex;
@@ -231,7 +223,7 @@ export default function Header({ active }) {
         }
         #mobile-menu .mobile-nav-link.active {
           background: rgba(66, 200, 193, 0.15);
-          borderColor: #42C8C1;
+          border-color: #42C8C1;
           color: #ffffff;
         }
         #mobile-menu .mobile-three-mpwrapp {
@@ -265,7 +257,6 @@ export default function Header({ active }) {
         }
       `}</style>
 
-      {/* Skip to main content link */}
       <a
         href="#main-content"
         className="skip-link"
@@ -282,7 +273,6 @@ export default function Header({ active }) {
               </Link>
             </div>
 
-            {/* Desktop nav links — hidden on mobile via CSS */}
             <div className="desktop-nav">
               {navItems.map((item) => {
                 const isActive = active === item.href;
@@ -304,7 +294,6 @@ export default function Header({ active }) {
               </a>
             </div>
 
-            {/* Desktop social links — hidden on mobile via CSS */}
             <div className="desktop-social">
               <ThemeToggle />
               <a href="mailto:Injuredworker34@gmail.com" className="social-link mail">
@@ -327,7 +316,6 @@ export default function Header({ active }) {
               </a>
             </div>
 
-            {/* Mobile hamburger toggle — visible on mobile only */}
             <button
               className="mobile-toggle"
               onClick={() => setMenuOpen(!menuOpen)}
@@ -342,7 +330,6 @@ export default function Header({ active }) {
         </div>
       </nav>
 
-      {/* Mobile menu overlay */}
       {menuOpen && (
         <div id="mobile-menu" role="menu">
           <button
