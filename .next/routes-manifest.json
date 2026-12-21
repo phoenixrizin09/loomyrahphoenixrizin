@@ -18,7 +18,25 @@
     "afterFiles": [],
     "fallback": []
   },
-  "dynamicRoutes": [],
+  "dynamicRoutes": [
+    {
+      "page": "/memes/[categorySlug]",
+      "regex": "^/memes/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPcategorySlug": "nxtPcategorySlug"
+      },
+      "namedRegex": "^/memes/(?<nxtPcategorySlug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/memes/[categorySlug]/[memeSlug]",
+      "regex": "^/memes/([^/]+?)/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPcategorySlug": "nxtPcategorySlug",
+        "nxtPmemeSlug": "nxtPmemeSlug"
+      },
+      "namedRegex": "^/memes/(?<nxtPcategorySlug>[^/]+?)/(?<nxtPmemeSlug>[^/]+?)(?:/)?$"
+    }
+  ],
   "staticRoutes": [
     {
       "page": "/",
@@ -129,7 +147,25 @@
       "namedRegex": "^/voices\\-perspectives(?:/)?$"
     }
   ],
-  "dataRoutes": [],
+  "dataRoutes": [
+    {
+      "page": "/memes/[categorySlug]",
+      "routeKeys": {
+        "nxtPcategorySlug": "nxtPcategorySlug"
+      },
+      "dataRouteRegex": "^/_next/data/9hM1RAPsC3kjN1MW44Ddw/memes/([^/]+?)\\.json$",
+      "namedDataRouteRegex": "^/_next/data/9hM1RAPsC3kjN1MW44Ddw/memes/(?<nxtPcategorySlug>[^/]+?)\\.json$"
+    },
+    {
+      "page": "/memes/[categorySlug]/[memeSlug]",
+      "routeKeys": {
+        "nxtPcategorySlug": "nxtPcategorySlug",
+        "nxtPmemeSlug": "nxtPmemeSlug"
+      },
+      "dataRouteRegex": "^/_next/data/9hM1RAPsC3kjN1MW44Ddw/memes/([^/]+?)/([^/]+?)\\.json$",
+      "namedDataRouteRegex": "^/_next/data/9hM1RAPsC3kjN1MW44Ddw/memes/(?<nxtPcategorySlug>[^/]+?)/(?<nxtPmemeSlug>[^/]+?)\\.json$"
+    }
+  ],
   "rsc": {
     "header": "rsc",
     "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
