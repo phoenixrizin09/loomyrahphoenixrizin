@@ -4,7 +4,6 @@ export default function Document() {
   return (
     <Html lang="en">
       <Head>
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="description" content="LOOMYRAH is an independent platform exploring uncomfortable truths, breaking stigmas, challenging systemic injustice, amplifying overlooked voices and promoting compassion, justice, accessibility and accountability." />
         <style jsx>{`
           :root {
