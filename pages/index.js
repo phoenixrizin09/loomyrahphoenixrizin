@@ -20,6 +20,8 @@ export default function Home() {
         padding: 'clamp(0.5rem, 2vw, 1rem)',
         textAlign: 'center'
       }} id="main-content">
+        <Header active="/" />
+
         <h1 style={{
           fontSize: 'clamp(2.5rem, 8vw, 5rem)',
           fontWeight: '900',
@@ -244,7 +246,6 @@ export default function Home() {
           </div>
         </div>
 
-        <Header active="/" />
       <SEO
         title="Home — LOOMYRAH"
         description="LOOMYRAH is an independent platform exploring uncomfortable truths, breaking stigmas, challenging systemic injustice, amplifying overlooked voices and promoting compassion, justice, accessibility and accountability."
