@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Header from '../components/Header';
+import SEO from '../components/SEO';
 
 export default function VoicesPerspectives() {
   return (
@@ -11,6 +12,12 @@ export default function VoicesPerspectives() {
       padding: 'clamp(1rem, 4vw, 2rem)'
     }} id="main-content">
       <Header active="/voices-perspectives" />
+      <SEO
+        title="Voices & Perspectives"
+        description="Voices & Perspectives — lived experiences & conversations. Community voices, interviews, different perspectives."
+        image="/images/og-voices.png"
+        url="/voices-perspectives"
+      />
 
         <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
           <div style={{ fontSize: '4rem', marginBottom: '0.5rem' }}>🗣️</div>

@@ -4,13 +4,7 @@ export default function Document() {
   return (
     <Html lang="en">
       <Head>
-        {/* Cloudflare Web Analytics */}
-        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
-        <script
-          defer
-          src="https://static.cloudflareinsights.com/beacon.min.js"
-          data-cf-beacon='{"token": "YOUR_CLOUDFLARE_MEASUREMENT_TOKEN_HERE"}'
-        ></script>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="description" content="LOOMYRAH is an independent platform exploring uncomfortable truths, breaking stigmas, challenging systemic injustice, amplifying overlooked voices and promoting compassion, justice, accessibility and accountability." />
         <style jsx>{`
           :root {

@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Header from '../components/Header';
+import SEO from '../components/SEO';
 import { useState } from 'react';
 
 export default function Contact() {
@@ -20,8 +21,14 @@ export default function Contact() {
       padding: 'clamp(1rem, 4vw, 2rem)'
     }} id="main-content">
       <Header active="/contact" />
+      <SEO
+        title="Contact"
+        description="Contact LOOMYRAH — connect and contribute. Have something to say? A story to share? Reach out."
+        image="/images/og-contact.png"
+        url="/contact"
+      />
 
-        <Link href="/" style={{ color: '#56328A', textDecoration: 'none', marginBottom: '2rem', display: 'inline-block' }}>
+        <Link href="/" style={{ color: '#B99AEF', textDecoration: 'none', marginBottom: '2rem', display: 'inline-block' }}>
           ← Back to Home
         </Link>
 
@@ -31,11 +38,11 @@ export default function Contact() {
             fontSize: 'clamp(2rem, 6vw, 4rem)',
             fontWeight: '900',
             marginBottom: '1rem',
-            color: '#56328A'
+            color: '#B99AEF'
           }}>
             Connect with LOOMYRAH
           </h1>
-          <p style={{ fontSize: 'clamp(1.25rem, 4vw, 1.75rem)', marginBottom: '1rem', color: '#56328A', fontWeight: '700' }}>
+          <p style={{ fontSize: 'clamp(1.25rem, 4vw, 1.75rem)', marginBottom: '1rem', color: '#B99AEF', fontWeight: '700' }}>
             Connect & Contribute
           </p>
         </div>
@@ -58,7 +65,7 @@ export default function Contact() {
           padding: '1.5rem',
           marginBottom: '2rem'
         }}>
-          <p style={{ margin: 0, color: '#56328A', fontWeight: 'bold', marginBottom: '0.5rem' }}>🔗 Sister Project: 3mpwrapp</p>
+          <p style={{ margin: 0, color: '#B99AEF', fontWeight: 'bold', marginBottom: '0.5rem' }}>🔗 Sister Project: 3mpwrapp</p>
           <p style={{ margin: 0, color: '#ccc', fontSize: '0.95rem' }}>
             This site is a sister project of <strong>3mpwrapp</strong> — the justice workflow app
             for injured workers and persons with disabilities. Every page connects to all 3mpwrapp user bases:
@@ -80,7 +87,7 @@ export default function Contact() {
           </a>
         </div>
 
-        <h2 style={{ color: '#56328A', marginTop: 0, fontSize: '1.75rem', marginBottom: '1.5rem' }}>
+        <h2 style={{ color: '#B99AEF', marginTop: 0, fontSize: '1.75rem', marginBottom: '1.5rem' }}>
           Possible Submissions
         </h2>
         <div style={{
@@ -231,7 +238,7 @@ export default function Contact() {
           </form>
         ) : (
           <div style={{ background: 'rgba(0,0,0,0.3)', padding: '3rem', borderRadius: '15px', textAlign: 'center' }}>
-            <h2 style={{ fontSize: '2rem', marginBottom: '1rem', color: '#56328A' }}>Message Sent!</h2>
+            <h2 style={{ fontSize: '2rem', marginBottom: '1rem', color: '#B99AEF' }}>Message Sent!</h2>
             <p>We'll get back to you soon. In solidarity.</p>
           </div>
         )}

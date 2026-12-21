@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Header from '../components/Header';
+import SEO from '../components/SEO';
 
 export default function Home() {
   return (
@@ -32,7 +33,7 @@ export default function Home() {
           fontSize: 'clamp(1.25rem, 4vw, 2rem)',
           fontWeight: '700',
           marginBottom: '0.5rem',
-          color: '#56328A',
+          color: '#B99AEF',
           textShadow: '0 0 10px rgba(86, 50, 138, 0.4)'
         }}>
           A Universe Beyond the Expected.
@@ -194,7 +195,7 @@ export default function Home() {
           <h2 style={{
             marginBottom: '2rem',
             fontSize: '1.75rem',
-            color: '#56328A',
+            color: '#B99AEF',
             textAlign: 'center'
           }}>
             Three Pillars
@@ -244,6 +245,12 @@ export default function Home() {
         </div>
 
         <Header active="/" />
+      <SEO
+        title="Home — LOOMYRAH"
+        description="LOOMYRAH is an independent platform exploring uncomfortable truths, breaking stigmas, challenging systemic injustice, amplifying overlooked voices and promoting compassion, justice, accessibility and accountability."
+        image="/images/og-home.png"
+        url="/"
+      />
 
         <div style={{
           marginTop: '4rem',
@@ -255,7 +262,7 @@ export default function Home() {
           backdropFilter: 'blur(10px)',
           textAlign: 'center'
         }}>
-          <h3 style={{ marginBottom: '1rem', color: '#56328A', fontSize: '1.5rem' }}>
+          <h3 style={{ marginBottom: '1rem', color: '#B99AEF', fontSize: '1.5rem' }}>
             You Don't Have to Agree with Everything.
           </h3>
           <p style={{ fontSize: '1.1rem', opacity: 0.9, lineHeight: 1.8, marginBottom: '1.5rem' }}>

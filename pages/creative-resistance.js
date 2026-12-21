@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Header from '../components/Header';
+import SEO from '../components/SEO';
 
 export default function CreativeResistance() {
   return (
@@ -11,6 +12,12 @@ export default function CreativeResistance() {
       padding: 'clamp(1rem, 4vw, 2rem)'
     }} id="main-content">
       <Header active="/creative-resistance" />
+      <SEO
+        title="Creative Resistance"
+        description="Creative Resistance — memes, satire, art and social commentary. PhoenixRizin09's creative voice as advocacy."
+        image="/images/og-creative-resistance.png"
+        url="/creative-resistance"
+      />
 
         <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
           <div style={{ fontSize: '4rem', marginBottom: '0.5rem' }}>🎨</div>
@@ -152,7 +159,7 @@ export default function CreativeResistance() {
           color: '#B99AEF',
           textAlign: 'left'
         }}>
-          <h2 style={{ color: '#56328A', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
+          <h2 style={{ color: '#B99AEF', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
             🖼️ Original Meme Gallery — Injured Workers Unite
           </h2>
           <p style={{ marginBottom: '1rem' }}>
@@ -164,7 +171,7 @@ export default function CreativeResistance() {
             background: 'transparent',
             border: '2px solid rgba(86, 50, 138, 0.3)',
             borderRadius: '8px',
-            color: '#56328A',
+            color: '#B99AEF',
             textDecoration: 'none',
             fontWeight: 'bold',
             fontSize: '1rem',

@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
 import Link from 'next/link';
 import Header from '../../components/Header';
+import SEO from '../../components/SEO';
 
 const CATEGORIES = [
   { name: '01 Memes & Satire', slug: 'memes-and-satire', label: 'Memes & Satire' },
@@ -116,6 +117,12 @@ export default function Memes() {
     return (
       <div style={{ minHeight: '100vh', background: '#050505', color: '#F3F0F8', fontFamily: 'system-ui, -apple-system, sans-serif', padding: 'clamp(1rem, 4vw, 2rem)' }}>
         <Header active="/memes" />
+      <SEO
+        title="Memes (Original Gallery)"
+        description="Memes & satire by phoenixrizin09 — injured worker, advocate, maker of 3mpwrapr. 344 memes across 6 categories. Share freely with credit."
+        image="/images/og-memes.png"
+        url="/memes"
+      />
         <div id="main-content" style={{ maxWidth: '100%', width: '100%', textAlign: 'center', paddingTop: '4rem' }}>
           <h1 style={{ fontSize: 'clamp(2rem, 6vw, 4rem)', fontWeight: '900', marginBottom: '1rem', color: '#56328A' }}>Memes</h1>
           <p>Loading gallery...</p>

@@ -211,7 +211,7 @@ export default function Header({ active }) {
                 justifyContent: 'center',
                 transition: 'all 0.2s',
               }}>📘</a>
-              <a href="https://www.instagram.com/phoenixrizin09?knvt=MWVldG5obW05eWtlcQ==" target="_blank" rel="noopener noreferrer" style={{
+              <a href="https://www.instagram.com/phoenixrizin09" target="_blank" rel="noopener noreferrer" style={{
                 padding: '0.65rem 1rem',
                 background: 'transparent',
                 border: '1px solid rgba(66, 200, 193, 0.3)',

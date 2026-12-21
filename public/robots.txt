@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://loomyrahphoenixrizin.pages.dev/sitemap.xml

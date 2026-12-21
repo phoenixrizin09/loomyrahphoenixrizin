@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Header from '../components/Header';
+import SEO from '../components/SEO';
 
 export default function TheChangeLab() {
   return (
@@ -11,6 +12,12 @@ export default function TheChangeLab() {
       padding: 'clamp(1rem, 4vw, 2rem)'
     }} id="main-content">
       <Header active="/the-change-lab" />
+      <SEO
+        title="The Change Lab"
+        description="The Change Lab — advocacy, accessibility, resources. Human rights, workers' rights, disability resources, advocacy toolkit."
+        image="/images/og-change-lab.png"
+        url="/the-change-lab"
+      />
 
         <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
           <div style={{ fontSize: '4rem', marginBottom: '0.5rem' }}>🧪</div>

@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Header from '../components/Header';
+import SEO from '../components/SEO';
 
 export default function Community() {
   return (
@@ -11,6 +12,12 @@ export default function Community() {
       padding: 'clamp(1rem, 4vw, 2rem)'
     }} id="main-content">
       <Header active="/community" />
+      <SEO
+        title="Community"
+        description="The LOOMYRAH Community — different minds, shared humanity. Get involved, share your experience, participate in advocacy."
+        image="/images/og-community.png"
+        url="/community"
+      />
 
         <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
           <div style={{ fontSize: '4rem', marginBottom: '0.5rem' }}>🤝</div>
@@ -18,11 +25,11 @@ export default function Community() {
             fontSize: 'clamp(2rem, 6vw, 4rem)',
             fontWeight: '900',
             marginBottom: '1rem',
-            color: '#56328A'
+            color: '#B99AEF'
           }}>
             The LOOMYRAH Community
           </h1>
-          <p style={{ fontSize: 'clamp(1.25rem, 4vw, 1.75rem)', marginBottom: '1rem', color: '#56328A', fontWeight: '700' }}>
+          <p style={{ fontSize: 'clamp(1.25rem, 4vw, 1.75rem)', marginBottom: '1rem', color: '#B99AEF', fontWeight: '700' }}>
             Different Minds. Shared Humanity.
           </p>
         </div>
@@ -42,7 +49,7 @@ export default function Community() {
           </p>
         </div>
 
-        <h2 style={{ color: '#56328A', marginTop: 0, fontSize: '1.75rem', marginBottom: '1.5rem' }}>
+        <h2 style={{ color: '#B99AEF', marginTop: 0, fontSize: '1.75rem', marginBottom: '1.5rem' }}>
           Get Involved
         </h2>
         <div style={{
@@ -144,7 +151,7 @@ export default function Community() {
           color: '#B99AEF',
           textAlign: 'left'
         }}>
-          <h2 style={{ color: '#56328A', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
+          <h2 style={{ color: '#B99AEF', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
             Community Principles
           </h2>
           <p style={{ marginBottom: '0.75rem' }}>

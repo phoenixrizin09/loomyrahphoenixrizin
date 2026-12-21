@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Header from '../components/Header';
+import SEO from '../components/SEO';
 
 export default function UncomfortableTruths() {
   return (
@@ -11,6 +12,12 @@ export default function UncomfortableTruths() {
       padding: 'clamp(1rem, 4vw, 2rem)'
     }} id="main-content">
       <Header active="/uncomfortable-truths" />
+      <SEO
+        title="Uncomfortable Truths"
+        description="Uncomfortable Truths — exploring overlooked realities and difficult subjects."
+        image="/images/og-uncomfortable-truths.png"
+        url="/uncomfortable-truths"
+      />
 
         <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
           <div style={{ fontSize: '4rem', marginBottom: '0.5rem' }}>⚠️</div>

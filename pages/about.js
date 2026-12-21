@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Header from '../components/Header';
+import SEO from '../components/SEO';
 
 export default function About() {
   return (
@@ -11,6 +12,12 @@ export default function About() {
       padding: 'clamp(1rem, 4vw, 2rem)',
     }}>
       <Header active="/about" />
+      <SEO
+        title="About"
+        description="Lissa's story — injured worker, advocate, maker of 3mpwrapr. The LOOMYRAH origin, mission, vision, and core values."
+        image="/images/og-about.png"
+        url="/about"
+      />
 
       <div style={{ maxWidth: '100%', width: '100%' }} id="main-content">
         <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
@@ -173,7 +180,7 @@ export default function About() {
               background: 'transparent',
               border: '2px solid #56328A',
               borderRadius: '8px',
-              color: '#56328A',
+              color: '#B99AEF',
               textDecoration: 'none',
               fontWeight: 'bold',
               fontSize: '0.95rem',
@@ -189,7 +196,7 @@ export default function About() {
         </div>
 
         <div style={{ marginBottom: '3rem' }}>
-          <h2 style={{ color: '#56328A', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
+          <h2 style={{ color: '#B99AEF', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
             🌌 LOOMYRAH — Brand Foundation
           </h2>
 
@@ -241,35 +248,35 @@ export default function About() {
             <h3 style={{ color: '#42C8C1', marginBottom: '0.5rem' }}>Core Values — What We Stand For</h3>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1rem' }}>
               <div style={{ padding: '1rem', background: 'rgba(255,255,255,0.03)', borderRadius: '8px' }}>
-                <p style={{ color: '#56328A', fontWeight: 'bold', margin: 0, fontSize: '0.95rem' }}>Compassion</p>
+                <p style={{ color: '#B99AEF', fontWeight: 'bold', margin: 0, fontSize: '0.95rem' }}>Compassion</p>
                 <p style={{ color: '#B99AEF', fontSize: '0.85rem', margin: '0.5rem 0 0', lineHeight: '1.5' }}>Humanity, dignity and understanding should be at the centre of how we treat one another.</p>
               </div>
               <div style={{ padding: '1rem', background: 'rgba(255,255,255,0.03)', borderRadius: '8px' }}>
-                <p style={{ color: '#56328A', fontWeight: 'bold', margin: 0, fontSize: '0.95rem' }}>Justice</p>
+                <p style={{ color: '#B99AEF', fontWeight: 'bold', margin: 0, fontSize: '0.95rem' }}>Justice</p>
                 <p style={{ color: '#B99AEF', fontSize: '0.85rem', margin: '0.5rem 0 0', lineHeight: '1.5' }}>Fairness, equality, human rights and dignity should not depend on someone's circumstances, influence or social position.</p>
               </div>
               <div style={{ padding: '1rem', background: 'rgba(255,255,255,0.03)', borderRadius: '8px' }}>
-                <p style={{ color: '#56328A', fontWeight: 'bold', margin: 0, fontSize: '0.95rem' }}>Accountability</p>
+                <p style={{ color: '#B99AEF', fontWeight: 'bold', margin: 0, fontSize: '0.95rem' }}>Accountability</p>
                 <p style={{ color: '#B99AEF', fontSize: '0.85rem', margin: '0.5rem 0 0', lineHeight: '1.5' }}>Power, authority and institutions must be open to scrutiny. Responsibility should never disappear behind titles, policies or bureaucracy.</p>
               </div>
               <div style={{ padding: '1rem', background: 'rgba(255,255,255,0.03)', borderRadius: '8px' }}>
-                <p style={{ color: '#56328A', fontWeight: 'bold', margin: 0, fontSize: '0.95rem' }}>Accessibility</p>
+                <p style={{ color: '#B99AEF', fontWeight: 'bold', margin: 0, fontSize: '0.95rem' }}>Accessibility</p>
                 <p style={{ color: '#B99AEF', fontSize: '0.85rem', margin: '0.5rem 0 0', lineHeight: '1.5' }}>Everyone deserves the opportunity to participate, contribute and access information without unnecessary barriers.</p>
               </div>
               <div style={{ padding: '1rem', background: 'rgba(255,255,255,0.03)', borderRadius: '8px' }}>
-                <p style={{ color: '#56328A', fontWeight: 'bold', margin: 0, fontSize: '0.95rem' }}>Truth</p>
+                <p style={{ color: '#B99AEF', fontWeight: 'bold', margin: 0, fontSize: '0.95rem' }}>Truth</p>
                 <p style={{ color: '#B99AEF', fontSize: '0.85rem', margin: '0.5rem 0 0', lineHeight: '1.5' }}>Question assumptions, examine evidence, seek transparency and remain willing to reconsider what we believe.</p>
               </div>
               <div style={{ padding: '1rem', background: 'rgba(255,255,255,0.03)', borderRadius: '8px' }}>
-                <p style={{ color: '#56328A', fontWeight: 'bold', margin: 0, fontSize: '0.95rem' }}>Open Perspectives</p>
+                <p style={{ color: '#B99AEF', fontWeight: 'bold', margin: 0, fontSize: '0.95rem' }}>Open Perspectives</p>
                 <p style={{ color: '#B99AEF', fontSize: '0.85rem', margin: '0.5rem 0 0', lineHeight: '1.5' }}>Different experiences and viewpoints matter. Critical thinking requires curiosity, listening and the willingness to challenge our own assumptions.</p>
               </div>
               <div style={{ padding: '1rem', background: 'rgba(255,255,255,0.03)', borderRadius: '8px' }}>
-                <p style={{ color: '#56328A', fontWeight: 'bold', margin: 0, fontSize: '0.95rem' }}>Courage</p>
+                <p style={{ color: '#B99AEF', fontWeight: 'bold', margin: 0, fontSize: '0.95rem' }}>Courage</p>
                 <p style={{ color: '#B99AEF', fontSize: '0.85rem', margin: '0.5rem 0 0', lineHeight: '1.5' }}>Uncomfortable conversations are sometimes necessary. Silence should not be the price of acceptance.</p>
               </div>
               <div style={{ padding: '1rem', background: 'rgba(255,255,255,0.03)', borderRadius: '8px' }}>
-                <p style={{ color: '#56328A', fontWeight: 'bold', margin: 0, fontSize: '0.95rem' }}>Transformation</p>
+                <p style={{ color: '#B99AEF', fontWeight: 'bold', margin: 0, fontSize: '0.95rem' }}>Transformation</p>
                 <p style={{ color: '#B99AEF', fontSize: '0.85rem', margin: '0.5rem 0 0', lineHeight: '1.5' }}>Awareness should lead to understanding, and understanding should create opportunities for meaningful action.</p>
               </div>
             </div>
@@ -277,7 +284,7 @@ export default function About() {
         </div>
 
         <div style={{ marginBottom: '3rem' }}>
-          <h2 style={{ color: '#56328A', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
+          <h2 style={{ color: '#B99AEF', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
             🔍 About LOOMYRAH — More Than a Name
           </h2>
 
@@ -324,7 +331,7 @@ export default function About() {
         </div>
 
         <div style={{ marginBottom: '3rem' }}>
-          <h2 style={{ color: '#56328A', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
+          <h2 style={{ color: '#B99AEF', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
             📜 Editorial Principles
           </h2>
           <p style={{ color: '#B99AEF', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>
@@ -395,7 +402,7 @@ export default function About() {
         </div>
 
         <div style={{ marginBottom: '3rem' }}>
-          <h2 style={{ color: '#56328A', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
+          <h2 style={{ color: '#B99AEF', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
             🌌 Three Projects, Three Identities
           </h2>
           <p style={{ color: '#B99AEF', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>
@@ -417,7 +424,7 @@ export default function About() {
               border: '1px solid rgba(86, 50, 138, 0.2)',
               borderRadius: '12px'
             }}>
-              <h3 style={{ marginBottom: '0.5rem', color: '#56328A', fontSize: '1.1rem' }}>LOOMYRAH</h3>
+              <h3 style={{ marginBottom: '0.5rem', color: '#B99AEF', fontSize: '1.1rem' }}>LOOMYRAH</h3>
               <p style={{ fontSize: '0.9rem', opacity: 0.85, lineHeight: 1.6, margin: 0 }}>
                 The independent platform for uncomfortable truths, stigma-breaking, systemic accountability, and amplified voices.
               </p>
@@ -448,7 +455,7 @@ export default function About() {
         </div>
 
         <div style={{ marginBottom: '3rem' }}>
-          <h2 style={{ color: '#56328A', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
+          <h2 style={{ color: '#B99AEF', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
             🖤 Core Philosophy
           </h2>
           <p style={{ color: '#B99AEF', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left', fontSize: '1.1rem' }}>
