@@ -77,7 +77,10 @@ export default function Memes() {
       case 'bluesky':
         return `https://bsky.app/intent/compose?text=${encodeURIComponent(m.caption + ' ' + base + permalink(m))}`;
       case 'mastodon': {
-        const instance = localStorage.getItem('loomyrah_mastodon_instance') || 'mastodon.social';
+        const instance =
+          typeof window !== 'undefined'
+            ? localStorage.getItem('loomyrah_mastodon_instance') || 'mastodon.social'
+            : 'mastodon.social';
         return `https://${instance}/share?text=${encodeURIComponent(m.caption + ' ' + base + permalink(m))}`;
       }
       default:
@@ -255,12 +258,17 @@ export default function Memes() {
                     <div style={{ position: 'relative', paddingTop: '100%', overflow: 'hidden', background: '#0f1a2a' }}>
                       <a href={permalink(m)} style={{ display: 'block', position: 'absolute', inset: 0 }}>
                         <img
-                          src={`/images/memes/${cat.slug}/${m.filename}`}
-                          alt={m.alt}
-                          style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
-                          loading="lazy"
-                          decoding="async"
-                        />
+                              src={`/images/memes/${cat.slug}/${m.filename}`}
+                              alt={m.alt}
+                              style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+                              loading="lazy"
+                              decoding="async"
+                              onError={(e) => {
+                                e.currentTarget.style.display = 'none';
+                                e.currentTarget.parentElement.style.background = '#0f1a2a';
+                                e.currentTarget.parentElement.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100%;color:#888;font-size:0.75rem">Image unavailable</div>';
+                              }}
+                            />
                       </a>
                     </div>
                     <div style={{ padding: '1rem' }}>
