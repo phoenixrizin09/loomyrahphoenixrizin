@@ -1,41 +1,16 @@
 import Link from 'next/link';
 import Header from '../components/Header';
+import SEO from '../components/SEO';
+import { blogPosts } from '../lib/data/blog-posts';
 
 export default function Blog() {
-  const posts = [
-    {
-      title: 'Denial Is Not a Strategy',
-      date: 'Dec 12, 2026',
-      excerpt: 'Why WSIB claim denials spike in winter and what injured workers can do about it. Pattern recognition from 847 affected workers across the 3mpwrapp injured worker user base.',
-      href: '/blog/denial-not-strategy',
-    },
-    {
-      title: 'The Flywheel Effect',
-      date: 'Dec 10, 2026',
-      excerpt: 'How 3mpwrapp flywheels compound across every user base — injured workers, disability advocates, seniors, and creative resistance. Small actions, exponential results.',
-      href: '/blog/flywheel-effect',
-    },
-    {
-      title: 'My Memes, My Rules',
-      date: 'Dec 8, 2026',
-      excerpt: 'Why I create my own memes. Personal creative resistance spanning every 3mpwrapp user base.',
-      href: '/blog/memes-my-rules',
-    },
-    {
-      title: 'Bill 105: Chronic Stress & the Workplace',
-      date: 'Dec 5, 2026',
-      excerpt: 'Ontario legislation addressing chronic stress and mental health at work. What it means for injured workers and disability advocates.',
-      href: '/blog/bill-105',
-    },
-  ];
-
   return (
     <div style={{
       minHeight: '100vh',
       background: 'linear-gradient(135deg, #050505 0%, #001a1a 50%, #050505 100%)',
       color: '#F3F0F8',
       fontFamily: 'system-ui, -apple-system, sans-serif',
-      padding: '2rem'
+      padding: 'clamp(1rem, 4vw, 2rem)'
     }}>
       <Header active="/blog" />
 
@@ -66,8 +41,8 @@ export default function Blog() {
           flexDirection: 'column',
           gap: '1.5rem',
         }}>
-          {posts.map((post) => (
-            <div key={post.href} style={{
+          {blogPosts.map((post) => (
+            <div key={post.slug} style={{
               background: 'rgba(255,255,255,0.03)',
               border: '1px solid #333',
               borderRadius: '15px',
@@ -75,10 +50,10 @@ export default function Blog() {
               transition: 'all 0.2s',
             }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.75rem' }}>
-                <Link href={post.href} style={{
+                <Link href={`/blog/${post.slug}`} style={{
                   fontSize: '1.4rem',
                   fontWeight: '800',
-                  color: '#56328A',
+                  color: '#B99AEF',
                   textDecoration: 'none',
                   marginBottom: '0.25rem',
                   display: 'block',
@@ -104,7 +79,7 @@ export default function Blog() {
           borderRadius: '15px',
           textAlign: 'center',
         }}>
-          <p style={{ color: '#56328A', fontWeight: 'bold', marginBottom: '0.5rem', fontSize: '0.9rem' }}>
+          <p style={{ color: '#B99AEF', fontWeight: 'bold', marginBottom: '0.5rem', fontSize: '0.9rem' }}>
             More posts coming
           </p>
           <p style={{ color: '#B99AEF', fontSize: '0.9rem', margin: 0 }}>
