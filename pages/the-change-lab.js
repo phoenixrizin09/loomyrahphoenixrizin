@@ -145,6 +145,144 @@ export default function TheChangeLab() {
             Resources are provided for informational and educational purposes. Readers should verify current eligibility, legal requirements and service information with the relevant organizations.
           </p>
         </div>
+
+        <h2 style={{ color: '#B99AEF', marginTop: '3rem', fontSize: '1.75rem', marginBottom: '1.5rem' }}>
+          📋 Advocacy Toolkit — Ready-to-Use Documents
+        </h2>
+        <p style={{ color: '#B99AEF', lineHeight: 1.7, marginBottom: '1.5rem', textAlign: 'left' }}>
+          Merged from the Templates page — ready-to-use advocacy documents for injured workers, disability advocates, and all user bases.
+        </p>
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
+          gap: '1.5rem',
+          marginBottom: '2rem'
+        }}>
+          <div style={{
+            background: 'rgba(255,255,255,0.05)',
+            border: '1px solid rgba(168, 85, 247, 0.2)',
+            borderRadius: '12px',
+            padding: '1.5rem'
+          }}>
+            <h3 style={{ color: '#B99AEF', marginTop: 0, fontSize: '1.1rem', marginBottom: '0.5rem' }}>📋 FOI Request Template</h3>
+            <p style={{ color: '#B99AEF', fontSize: '0.85rem', lineHeight: 1.5, margin: 0 }}>
+              Freedom of Information request template for WSIB, WSIAT, ODSP, and other government agencies.
+            </p>
+          </div>
+          <div style={{
+            background: 'rgba(255,255,255,0.05)',
+            border: '1px solid rgba(168, 85, 247, 0.2)',
+            borderRadius: '12px',
+            padding: '1.5rem'
+          }}>
+            <h3 style={{ color: '#B99AEF', marginTop: 0, fontSize: '1.1rem', marginBottom: '0.5rem' }}>⚖️ Ombudsman Complaint</h3>
+            <p style={{ color: '#B99AEF', fontSize: '0.85rem', lineHeight: 1.5, margin: 0 }}>
+              Complaint template for Ombudsman filings across all user bases — injured workers, disability, seniors, and more.
+            </p>
+          </div>
+          <div style={{
+            background: 'rgba(255,255,255,0.05)',
+            border: '1px solid rgba(168, 85, 247, 0.2)',
+            borderRadius: '12px',
+            padding: '1.5rem'
+          }}>
+            <h3 style={{ color: '#B99AEF', marginTop: 0, fontSize: '1.1rem', marginBottom: '0.5rem' }}>📝 Appeal Letter Template</h3>
+            <p style={{ color: '#B99AEF', fontSize: '0.85rem', lineHeight: 1.5, margin: 0 }}>
+              WSIB/WSIAT appeal letter template. Personalizable for individual claim situations.
+            </p>
+          </div>
+          <div style={{
+            background: 'rgba(255,255,255,0.05)',
+            border: '1px solid rgba(168, 85, 247, 0.2)',
+            borderRadius: '12px',
+            padding: '1.5rem'
+          }}>
+            <h3 style={{ color: '#B99AEF', marginTop: 0, fontSize: '1.1rem', marginBottom: '0.5rem' }}>🗣️ Media Contact Template</h3>
+            <p style={{ color: '#B99AEF', fontSize: '0.85rem', lineHeight: 1.5, margin: 0 }}>
+              Press release and media outreach template for sharing your story.
+            </p>
+          </div>
+          <div style={{
+            background: 'rgba(255,255,255,0.05)',
+            border: '1px solid rgba(168, 85, 247, 0.2)',
+            borderRadius: '12px',
+            padding: '1.5rem'
+          }}>
+            <h3 style={{ color: '#B99AEF', marginTop: 0, fontSize: '1.1rem', marginBottom: '0.5rem' }}>📢 Social Media Template</h3>
+            <p style={{ color: '#B99AEF', fontSize: '0.85rem', lineHeight: 1.5, margin: 0 }}>
+              Advocacy post templates for every user base. Pair with your memes from the Memes page.
+            </p>
+          </div>
+          <div style={{
+            background: 'rgba(255,255,255,0.05)',
+            border: '1px solid rgba(168, 85, 247, 0.2)',
+            borderRadius: '12px',
+            padding: '1.5rem'
+          }}>
+            <h3 style={{ color: '#B99AEF', marginTop: 0, fontSize: '1.1rem', marginBottom: '0.5rem' }}>✊ Solidarity Letter</h3>
+            <p style={{ color: '#B99AEF', fontSize: '0.85rem', lineHeight: 1.5, margin: 0 }}>
+              Coalition-building template to connect with other injured workers, disability advocates, and supporters.
+            </p>
+          </div>
+        </div>
+
+        <h2 style={{ color: '#B99AEF', marginTop: '2rem', fontSize: '1.75rem', marginBottom: '1.5rem' }}>
+          🗺️ Community Support — Resource Locations
+        </h2>
+        <p style={{ color: '#B99AEF', lineHeight: 1.7, marginBottom: '1.5rem', textAlign: 'left' }}>
+          Merged from the Map page — locations across Ontario and Canada: WSIB offices, ODSP offices, senior centres, disability rights organizations, and creative activism spaces.
+        </p>
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+          gap: '1.5rem',
+          marginBottom: '2rem'
+        }}>
+          <div style={{
+            padding: '1.5rem',
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(168, 85, 247, 0.2)',
+            borderRadius: '12px'
+          }}>
+            <h3 style={{ marginBottom: '0.5rem', color: '#B99AEF', fontSize: '1.1rem' }}>🩹 Injured Workers</h3>
+            <p style={{ fontSize: '0.9rem', opacity: 0.85, lineHeight: 1.6, margin: 0 }}>
+              WSIB offices, WSIAT hearing locations, injured worker support groups, and legal clinics across Ontario.
+            </p>
+          </div>
+          <div style={{
+            padding: '1.5rem',
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(168, 85, 247, 0.2)',
+            borderRadius: '12px'
+          }}>
+            <h3 style={{ marginBottom: '0.5rem', color: '#B99AEF', fontSize: '1.1rem' }}>♿ Disability Advocates</h3>
+            <p style={{ fontSize: '0.9rem', opacity: 0.85, lineHeight: 1.6, margin: 0 }}>
+              ODSP offices, disability rights organizations, independent living centres, and accessibility resource hubs.
+            </p>
+          </div>
+          <div style={{
+            padding: '1.5rem',
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(168, 85, 247, 0.2)',
+            borderRadius: '12px'
+          }}>
+            <h3 style={{ marginBottom: '0.5rem', color: '#B99AEF', fontSize: '1.1rem' }}>👵 Seniors</h3>
+            <p style={{ fontSize: '0.9rem', opacity: 0.85, lineHeight: 1.6, margin: 0 }}>
+              Senior centres, elder care advocacy, pension offices, and aging-with-disability support networks across Canada.
+            </p>
+          </div>
+          <div style={{
+            padding: '1.5rem',
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(168, 85, 247, 0.2)',
+            borderRadius: '12px'
+          }}>
+            <h3 style={{ marginBottom: '0.5rem', color: '#B99AEF', fontSize: '1.1rem' }}>🎨 Creative Resistance</h3>
+            <p style={{ fontSize: '0.9rem', opacity: 0.85, lineHeight: 1.6, margin: 0 }}>
+              Art collectives, meme-making workshops, storytelling events, and creative activism spaces.
+            </p>
+          </div>
+        </div>
       </div>
     </div>
   );

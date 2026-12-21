@@ -155,6 +155,79 @@ export default function TheObservatory() {
             Question authority. Examine the evidence. Follow the facts.
           </p>
         </div>
+
+        <h2 style={{ color: '#56328A', marginTop: '3rem', fontSize: '1.75rem', marginBottom: '1.5rem' }}>
+          📋 Legislative Watch — Tracked Bills & Policy
+        </h2>
+        <p style={{ color: '#B99AEF', lineHeight: 1.7, marginBottom: '1.5rem', textAlign: 'left' }}>
+          Merged from the Bills page — legislation and policy developments affecting people's rights and well-being across all user bases.
+        </p>
+        <div style={{
+          background: 'rgba(255,255,255,0.03)',
+          border: '1px solid #333',
+          borderRadius: '15px',
+          padding: '1.5rem',
+          marginBottom: '2rem',
+          overflowX: 'auto'
+        }}>
+          <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.9rem' }}>
+            <thead>
+              <tr style={{ textAlign: 'left', borderBottom: '2px solid #56328A' }}>
+                <th style={{ padding: '1rem', color: '#56328A' }}>Bill / Policy</th>
+                <th style={{ padding: '1rem', color: '#56328A' }}>Status</th>
+                <th style={{ padding: '1rem', color: '#56328A' }}>User Bases Affected</th>
+                <th style={{ padding: '1rem', color: '#56328A' }}>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
+                <td style={{ padding: '1rem', color: '#fff', fontWeight: 'bold' }}>Bill 105</td>
+                <td style={{ padding: '1rem', color: '#ff8844' }}>Active</td>
+                <td style={{ padding: '1rem', color: '#ccc' }}>Injured Workers • Disability Advocates • Seniors</td>
+                <td style={{ padding: '1rem', color: '#56328A' }}>Contact MPP →</td>
+              </tr>
+              <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
+                <td style={{ padding: '1rem', color: '#fff', fontWeight: 'bold' }}>WSIB Claim Denial Policy</td>
+                <td style={{ padding: '1rem', color: '#D9B66F' }}>Critical</td>
+                <td style={{ padding: '1rem', color: '#ccc' }}>Injured Workers • WSIB Claimants</td>
+                <td style={{ padding: '1rem', color: '#56328A' }}>File Appeal →</td>
+              </tr>
+              <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
+                <td style={{ padding: '1rem', color: '#fff', fontWeight: 'bold' }}>ODSP Eligibility Changes</td>
+                <td style={{ padding: '1rem', color: '#ff8844' }}>Monitoring</td>
+                <td style={{ padding: '1rem', color: '#ccc' }}>Disability Advocates • Seniors</td>
+                <td style={{ padding: '1rem', color: '#56328A' }}>Ombudsman →</td>
+              </tr>
+              <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
+                <td style={{ padding: '1rem', color: '#fff', fontWeight: 'bold' }}>WSIAT Appeal Timelines</td>
+                <td style={{ padding: '1rem', color: '#ff8844' }}>Warning</td>
+                <td style={{ padding: '1rem', color: '#ccc' }}>Injured Workers</td>
+                <td style={{ padding: '1rem', color: '#56328A' }}>Legal Prep →</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 style={{ color: '#56328A', marginTop: 0, fontSize: '1.2rem', marginBottom: '0.5rem' }}>
+          Bill 105 — Chronic Stress & the Workplace
+        </h3>
+        <p style={{ color: '#B99AEF', fontSize: '0.9rem', lineHeight: 1.6, marginBottom: '1rem' }}>
+          Ontario legislation addressing chronic stress and mental health in the workplace. Affects injured workers and disability advocates across all user bases.
+        </p>
+
+        <h3 style={{ color: '#56328A', marginTop: 0, fontSize: '1.2rem', marginBottom: '0.5rem' }}>
+          WSIB Reform
+        </h3>
+        <p style={{ color: '#B99AEF', fontSize: '0.9rem', lineHeight: 1.6, marginBottom: '1rem' }}>
+          Workers' Compensation changes affecting claim approvals, denial rates, and appeal processes. Core to injured worker user base.
+        </p>
+
+        <h3 style={{ color: '#56328A', marginTop: 0, fontSize: '1.2rem', marginBottom: '0' }}>
+          Disability Benefits
+        </h3>
+        <p style={{ color: '#B99AEF', fontSize: '0.9rem', lineHeight: 1.6, marginBottom: '0' }}>
+          ODSP and disability support program changes. Affects disability advocates and seniors.
+        </p>
       </div>
     </div>
   );

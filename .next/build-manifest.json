@@ -5,8 +5,8 @@
   "devFiles": [],
   "ampDevFiles": [],
   "lowPriorityFiles": [
-    "static/fVgi2licXoPiO4C527DII/_buildManifest.js",
-    "static/fVgi2licXoPiO4C527DII/_ssgManifest.js"
+    "static/Cgyc2aiRXz6_iFCq7Fx5n/_buildManifest.js",
+    "static/Cgyc2aiRXz6_iFCq7Fx5n/_ssgManifest.js"
   ],
   "rootMainFiles": [],
   "rootMainFilesTree": {},
@@ -113,14 +113,14 @@
       "static/chunks/framework-a6e0b7e30f98059a.js",
       "static/chunks/main-64dc93ea78f1f3b1.js",
       "static/chunks/230-6f6dbb566cd5139b.js",
-      "static/chunks/pages/the-change-lab-a7609fa881dab3f7.js"
+      "static/chunks/pages/the-change-lab-bcbf3119c2a9cf40.js"
     ],
     "/the-dispatches": [
       "static/chunks/webpack-b853b9dae6afc149.js",
       "static/chunks/framework-a6e0b7e30f98059a.js",
       "static/chunks/main-64dc93ea78f1f3b1.js",
       "static/chunks/230-6f6dbb566cd5139b.js",
-      "static/chunks/pages/the-dispatches-1725da1c0b1eaeb5.js"
+      "static/chunks/pages/the-dispatches-8dc8103512f99013.js"
     ],
     "/the-eye": [
       "static/chunks/webpack-b853b9dae6afc149.js",
@@ -135,7 +135,7 @@
       "static/chunks/framework-a6e0b7e30f98059a.js",
       "static/chunks/main-64dc93ea78f1f3b1.js",
       "static/chunks/230-6f6dbb566cd5139b.js",
-      "static/chunks/pages/the-observatory-336a3baf88ef496a.js"
+      "static/chunks/pages/the-observatory-ec04ac39564f1b85.js"
     ],
     "/uncomfortable-truths": [
       "static/chunks/webpack-b853b9dae6afc149.js",

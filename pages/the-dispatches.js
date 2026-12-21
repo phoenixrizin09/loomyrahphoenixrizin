@@ -157,6 +157,149 @@ export default function TheDispatches() {
             We aim to inform, not dictate what people must believe.
           </p>
         </div>
+
+        <h2 style={{ color: '#D9B66F', marginTop: '3rem', fontSize: '1.75rem', marginBottom: '1.5rem' }}>
+          🎯 Investigations — Target Tracking
+        </h2>
+        <p style={{ color: '#B99AEF', lineHeight: 1.7, marginBottom: '1.5rem', textAlign: 'left' }}>
+          Merged from Target Acquisition — institutions and actors tracked for accountability across all user bases.
+        </p>
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
+          gap: '1.5rem',
+          marginBottom: '2rem'
+        }}>
+          <div style={{
+            padding: '1.5rem',
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(217, 182, 111, 0.2)',
+            borderRadius: '12px'
+          }}>
+            <h3 style={{ marginBottom: '0.5rem', color: '#D9B66F', fontSize: '1.1rem' }}>Insurance Companies</h3>
+            <p style={{ fontSize: '0.85rem', opacity: 0.85, lineHeight: 1.6, margin: 0 }}>
+              Manulife Financial, Sun Life — claim denial rates, offshore assessment centers, algorithmic bias.
+            </p>
+          </div>
+          <div style={{
+            padding: '1.5rem',
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(217, 182, 111, 0.2)',
+            borderRadius: '12px'
+          }}>
+            <h3 style={{ marginBottom: '0.5rem', color: '#D9B66F', fontSize: '1.1rem' }}>Government Agencies</h3>
+            <p style={{ fontSize: '0.85rem', opacity: 0.85, lineHeight: 1.6, margin: 0 }}>
+              WSIB Ontario, ODSP — denial rate spikes, adjudicator conflicts, eligibility tightening.
+            </p>
+          </div>
+          <div style={{
+            padding: '1.5rem',
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(217, 182, 111, 0.2)',
+            borderRadius: '12px'
+          }}>
+            <h3 style={{ marginBottom: '0.5rem', color: '#D9B66F', fontSize: '1.1rem' }}>Corporations</h3>
+            <p style={{ fontSize: '0.85rem', opacity: 0.85, lineHeight: 1.6, margin: 0 }}>
+              Amazon Canada, Uber/Lyft — injury rates, union busting, worker classification violations.
+            </p>
+          </div>
+          <div style={{
+            padding: '1.5rem',
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid rgba(217, 182, 111, 0.2)',
+            borderRadius: '12px'
+          }}>
+            <h3 style={{ marginBottom: '0.5rem', color: '#D9B66F', fontSize: '1.1rem' }}>Politicians</h3>
+            <p style={{ fontSize: '0.85rem', opacity: 0.85, lineHeight: 1.6, margin: 0 }}>
+              Ontario Premier — ODSP cuts, WSIB board appointments, corporate donor influence.
+            </p>
+          </div>
+        </div>
+
+        <h2 style={{ color: '#D9B66F', marginTop: '2rem', fontSize: '1.75rem', marginBottom: '1.5rem' }}>
+          📝 Recent Articles
+        </h2>
+        <p style={{ color: '#B99AEF', lineHeight: 1.7, marginBottom: '1.5rem', textAlign: 'left' }}>
+          Merged from the Blog page — personal reflections, advocacy notes, and field reports.
+        </p>
+        <div style={{
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '1.5rem'
+        }}>
+          <div style={{
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid #333',
+            borderRadius: '15px',
+            padding: '1.5rem'
+          }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.5rem' }}>
+              <span style={{ fontSize: '1.4rem', fontWeight: '800', color: '#D9B66F', textDecoration: 'none', display: 'block' }}>
+                Denial Is Not a Strategy
+              </span>
+              <span style={{ fontSize: '0.8rem', color: '#888', background: 'rgba(255,255,255,0.05)', padding: '0.2rem 0.6rem', borderRadius: '4px' }}>
+                Dec 12, 2026
+              </span>
+            </div>
+            <p style={{ color: '#B99AEF', fontSize: '0.9rem', lineHeight: 1.7, margin: 0 }}>
+              Why WSIB claim denials spike in winter and what injured workers can do about it. Pattern recognition from 847 affected workers.
+            </p>
+          </div>
+          <div style={{
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid #333',
+            borderRadius: '15px',
+            padding: '1.5rem'
+          }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.5rem' }}>
+              <span style={{ fontSize: '1.4rem', fontWeight: '800', color: '#D9B66F', textDecoration: 'none', display: 'block' }}>
+                The Flywheel Effect
+              </span>
+              <span style={{ fontSize: '0.8rem', color: '#888', background: 'rgba(255,255,255,0.05)', padding: '0.2rem 0.6rem', borderRadius: '4px' }}>
+                Dec 10, 2026
+              </span>
+            </div>
+            <p style={{ color: '#B99AEF', fontSize: '0.9rem', lineHeight: 1.7, margin: 0 }}>
+              How flywheels compound across every user base — injured workers, disability advocates, seniors, and creative resistance.
+            </p>
+          </div>
+          <div style={{
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid #333',
+            borderRadius: '15px',
+            padding: '1.5rem'
+          }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.5rem' }}>
+              <span style={{ fontSize: '1.4rem', fontWeight: '800', color: '#D9B66F', textDecoration: 'none', display: 'block' }}>
+                My Memes, My Rules
+              </span>
+              <span style={{ fontSize: '0.8rem', color: '#888', background: 'rgba(255,255,255,0.05)', padding: '0.2rem 0.6rem', borderRadius: '4px' }}>
+                Dec 8, 2026
+              </span>
+            </div>
+            <p style={{ color: '#B99AEF', fontSize: '0.9rem', lineHeight: 1.7, margin: 0 }}>
+              Why I create my own memes. Personal creative resistance spanning every user base.
+            </p>
+          </div>
+          <div style={{
+            background: 'rgba(255,255,255,0.03)',
+            border: '1px solid #333',
+            borderRadius: '15px',
+            padding: '1.5rem'
+          }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.5rem' }}>
+              <span style={{ fontSize: '1.4rem', fontWeight: '800', color: '#D9B66F', textDecoration: 'none', display: 'block' }}>
+                Bill 105: Chronic Stress & the Workplace
+              </span>
+              <span style={{ fontSize: '0.8rem', color: '#888', background: 'rgba(255,255,255,0.05)', padding: '0.2rem 0.6rem', borderRadius: '4px' }}>
+                Dec 5, 2026
+              </span>
+            </div>
+            <p style={{ color: '#B99AEF', fontSize: '0.9rem', lineHeight: 1.7, margin: 0 }}>
+              Ontario legislation addressing chronic stress and mental health at work. What it means for injured workers and disability advocates.
+            </p>
+          </div>
+        </div>
       </div>
     </div>
   );
