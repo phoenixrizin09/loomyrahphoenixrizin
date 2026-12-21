@@ -52,6 +52,15 @@ export default function CategoryPage({ memes, category }) {
       <Head>
         <title>{category.label} — Memes — LOOMYRAH</title>
         <meta name="description" content={`${category.label} — ${memes.length} memes by phoenixrizin09. Creative resistance: memes as creative voice, social commentary, advocacy.`} />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content={`https://loomyrahphoenixrizin.pages.dev/memes/${category.slug}`} />
+        <meta property="og:title" content={`${category.label} — Memes — LOOMYRAH`} />
+        <meta property="og:description" content={`${category.label} — ${memes.length} memes by phoenixrizin09. Creative resistance: memes as creative voice, social commentary, advocacy.`} />
+        <meta property="og:image" content="https://loomyrahphoenixrizin.pages.dev/images/og-memes.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={`${category.label} — Memes — LOOMYRAH`} />
+        <meta name="twitter:description" content={`${category.label} — ${memes.length} memes by phoenixrizin09. Creative resistance: memes as creative voice, social commentary, advocacy.`} />
+        <meta name="twitter:image" content="https://loomyrahphoenixrizin.pages.dev/images/og-memes.png" />
       </Head>
       <a href="#main-content" className="skip-link" style={{ position: 'absolute', top: '-100px', left: 0, background: '#42C8C1', color: '#050505', padding: '0.75rem 1.5rem', zIndex: 10000, borderRadius: '0 0 8px 8px', textDecoration: 'none', fontWeight: 'bold' }}>
         Skip to main content
