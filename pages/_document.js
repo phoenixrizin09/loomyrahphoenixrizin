@@ -5,6 +5,7 @@ export default function Document() {
     <Html lang="en">
       <Head>
         {/* Cloudflare Web Analytics */}
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
         <script
           defer
           src="https://static.cloudflareinsights.com/beacon.min.js"

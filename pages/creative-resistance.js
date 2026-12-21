@@ -8,13 +8,9 @@ export default function CreativeResistance() {
       background: '#050505',
       color: '#F3F0F8',
       fontFamily: 'system-ui, -apple-system, sans-serif',
-    }}>
-      <div style={{
-        maxWidth: '1200px',
-        margin: '0 auto',
-        padding: '2rem'
-      }} id="main-content">
-        <Header active="/creative-resistance" />
+      padding: 'clamp(1rem, 4vw, 2rem)'
+    }} id="main-content">
+      <Header active="/creative-resistance" />
 
         <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
           <div style={{ fontSize: '4rem', marginBottom: '0.5rem' }}>🎨</div>
@@ -178,6 +174,5 @@ export default function CreativeResistance() {
           </a>
         </div>
       </div>
-    </div>
   );
 }

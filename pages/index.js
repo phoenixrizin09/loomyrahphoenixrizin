@@ -8,6 +8,7 @@ export default function Home() {
       background: 'linear-gradient(135deg, #050505 0%, #001a1a 50%, #050505 100%)',
       color: '#F3F0F8',
       fontFamily: 'system-ui, -apple-system, sans-serif',
+      padding: 'clamp(1rem, 4vw, 2rem)'
     }}>
       <div style={{
         display: 'flex',
@@ -15,7 +16,7 @@ export default function Home() {
         alignItems: 'center',
         justifyContent: 'center',
         minHeight: '100vh',
-        padding: '2rem',
+        padding: 'clamp(0.5rem, 2vw, 1rem)',
         textAlign: 'center'
       }} id="main-content">
         <h1 style={{
@@ -66,7 +67,7 @@ export default function Home() {
           background: 'rgba(255,255,255,0.03)',
           border: '1px solid rgba(86, 50, 138, 0.2)',
           borderRadius: '20px',
-          maxWidth: '900px',
+          maxWidth: '100%',
           textAlign: 'left'
         }}>
           <h2 style={{
@@ -122,7 +123,7 @@ export default function Home() {
           background: 'rgba(255,255,255,0.03)',
           border: '1px solid rgba(255, 68, 0, 0.2)',
           borderRadius: '20px',
-          maxWidth: '900px',
+          maxWidth: '100%',
           textAlign: 'left'
         }}>
           <h2 style={{
@@ -250,7 +251,7 @@ export default function Home() {
           background: 'rgba(255,255,255,0.03)',
           border: '1px solid rgba(66, 200, 193, 0.2)',
           borderRadius: '20px',
-          maxWidth: '800px',
+          maxWidth: '100%',
           backdropFilter: 'blur(10px)',
           textAlign: 'center'
         }}>
@@ -271,7 +272,7 @@ export default function Home() {
           padding: '2rem',
           background: 'rgba(0,0,0,0.2)',
           borderRadius: '20px',
-          maxWidth: '800px',
+          maxWidth: '100%',
           backdropFilter: 'blur(10px)',
           textAlign: 'center'
         }}>

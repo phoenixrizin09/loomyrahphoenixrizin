@@ -21,19 +21,42 @@ export default function Header({ active }) {
 
   return (
     <>
+      {/* Skip to main content link */}
+      <a
+        href="#main-content"
+        className="skip-link"
+        style={{
+          position: 'absolute',
+          left: '0.5rem',
+          top: '0.5rem',
+          background: '#42C8C1',
+          color: '#050505',
+          padding: '0.75rem 1rem',
+          borderRadius: '4px',
+          textDecoration: 'none',
+          fontWeight: 'bold',
+          fontSize: '1rem',
+          zIndex: 99999,
+          transform: 'translateY(-100%)',
+          transition: 'transform 0.2s',
+        }}
+      >
+        Skip to main content
+      </a>
+
       <nav style={{
         position: 'sticky',
         top: 0,
         zIndex: 9999,
         background: '#050505',
         borderBottom: '2px solid #56328A',
-        padding: '0.85rem 1rem',
+        padding: '0.75rem 1rem',
         backdropFilter: 'blur(12px)',
         boxShadow: '0 4px 20px rgba(66, 200, 193, 0.15)',
         width: '100%',
         boxSizing: 'border-box',
       }}>
-        <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 1rem' }}>
+        <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0', width: '100%' }}>
           <div style={{
             display: 'flex',
             alignItems: 'center',
@@ -49,26 +72,40 @@ export default function Header({ active }) {
                 fontSize: '1.25rem',
                 letterSpacing: '-0.5px',
                 textShadow: '0 0 10px rgba(66, 200, 193, 0.5)',
+                minWidth: '44px',
+                display: 'flex',
+                alignItems: 'center',
               }}>
                 LOOMYRAH
               </Link>
             </div>
 
-            <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+            {/* Desktop nav links — hidden on mobile */}
+            <div style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '0.4rem',
+              flexWrap: 'wrap',
+              '@media (max-width: 767px)': {
+                display: 'none',
+              },
+            }}>
               {navItems.map((item) => {
                 const isActive = active === item.href;
                 return (
                   <Link key={item.href} href={item.href} style={{
-                    padding: '0.55rem 0.95rem',
+                    padding: '0.65rem 1rem',
                     background: isActive ? 'rgba(66, 200, 193, 0.15)' : 'transparent',
                     border: isActive ? '1px solid #42C8C1' : '1px solid rgba(66, 200, 193, 0.3)',
                     borderRadius: '6px',
                     color: isActive ? '#ffffff' : '#B99AEF',
                     textDecoration: 'none',
                     fontSize: '0.88rem',
+                    minWidth: '44px',
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '0.4rem',
                     transition: 'all 0.2s',
-                    whiteSpace: 'nowrap',
-                    textShadow: isActive ? '0 0 10px rgba(66, 200, 193, 0.6)' : 'none',
                   }}>
                     {item.icon} {item.label}
                   </Link>
@@ -76,7 +113,7 @@ export default function Header({ active }) {
               })}
               <a href="https://3mpwrapp.ca" style={{
                 marginLeft: '0.5rem',
-                padding: '0.55rem 1rem',
+                padding: '0.65rem 1rem',
                 background: 'linear-gradient(135deg, #56328A 0%, #42C8C1 100%)',
                 border: '2px solid #56328A',
                 borderRadius: '6px',
@@ -84,101 +121,133 @@ export default function Header({ active }) {
                 textDecoration: 'none',
                 fontWeight: 'bold',
                 fontSize: '0.88rem',
+                minWidth: '44px',
+                display: 'flex',
+                alignItems: 'center',
+                gap: '0.4rem',
                 transition: 'all 0.2s',
-                whiteSpace: 'nowrap',
-                boxShadow: '0 0 15px rgba(86, 50, 138, 0.4)',
               }}>
-                🔗 3mpwrapp — Sister Project
+                🔗 3mpwrapp
               </a>
             </div>
 
-            <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+            {/* Desktop social links — hidden on mobile */}
+            <div style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '0.4rem',
+              '@media (max-width: 767px)': {
+                display: 'none',
+              },
+            }}>
               <ThemeToggle />
               <a href="mailto:Injuredworker34@gmail.com" style={{
-                padding: '0.55rem 0.95rem',
+                padding: '0.65rem 1rem',
                 background: 'transparent',
                 border: '1px solid rgba(66, 200, 193, 0.3)',
                 borderRadius: '6px',
                 color: '#42C8C1',
                 textDecoration: 'none',
-                fontSize: '0.88rem',
-                whiteSpace: 'nowrap',
+                fontSize: '1rem',
+                minWidth: '44px',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
                 transition: 'all 0.2s',
               }}>✉️</a>
               <a href="https://mastodon.social/@PhoenixRizin09" target="_blank" rel="noopener noreferrer" style={{
-                padding: '0.55rem 0.95rem',
+                padding: '0.65rem 1rem',
                 background: 'transparent',
                 border: '1px solid rgba(66, 200, 193, 0.3)',
                 borderRadius: '6px',
                 color: '#56328A',
                 textDecoration: 'none',
-                fontSize: '0.88rem',
-                whiteSpace: 'nowrap',
+                fontSize: '1rem',
+                minWidth: '44px',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
                 transition: 'all 0.2s',
               }}>🐘</a>
               <a href="https://bsky.app/profile/phoenixrizin09.bsky.social" target="_blank" rel="noopener noreferrer" style={{
-                padding: '0.55rem 0.95rem',
+                padding: '0.65rem 1rem',
                 background: 'transparent',
                 border: '1px solid rgba(66, 200, 193, 0.3)',
                 borderRadius: '6px',
                 color: '#56328A',
                 textDecoration: 'none',
-                fontSize: '0.88rem',
-                whiteSpace: 'nowrap',
+                fontSize: '1rem',
+                minWidth: '44px',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
                 transition: 'all 0.2s',
               }}>🦋</a>
               <a href="https://x.com/PhoenixRizin09" target="_blank" rel="noopener noreferrer" style={{
-                padding: '0.55rem 0.95rem',
+                padding: '0.65rem 1rem',
                 background: 'transparent',
                 border: '1px solid rgba(66, 200, 193, 0.3)',
                 borderRadius: '6px',
                 color: '#42C8C1',
                 textDecoration: 'none',
-                fontSize: '0.88rem',
-                whiteSpace: 'nowrap',
+                fontSize: '1rem',
+                minWidth: '44px',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
                 transition: 'all 0.2s',
               }}>𝕏</a>
               <a href="https://www.facebook.com/share/1DghfUA3Mp/" target="_blank" rel="noopener noreferrer" style={{
-                padding: '0.55rem 0.95rem',
+                padding: '0.65rem 1rem',
                 background: 'transparent',
                 border: '1px solid rgba(66, 200, 193, 0.3)',
                 borderRadius: '6px',
                 color: '#56328A',
                 textDecoration: 'none',
-                fontSize: '0.88rem',
-                whiteSpace: 'nowrap',
+                fontSize: '1rem',
+                minWidth: '44px',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
                 transition: 'all 0.2s',
               }}>📘</a>
               <a href="https://www.instagram.com/phoenixrizin09?knvt=MWVldG5obW05eWtlcQ==" target="_blank" rel="noopener noreferrer" style={{
-                padding: '0.55rem 0.95rem',
+                padding: '0.65rem 1rem',
                 background: 'transparent',
                 border: '1px solid rgba(66, 200, 193, 0.3)',
                 borderRadius: '6px',
                 color: '#42C8C1',
                 textDecoration: 'none',
-                fontSize: '0.88rem',
-                whiteSpace: 'nowrap',
+                fontSize: '1rem',
+                minWidth: '44px',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
                 transition: 'all 0.2s',
               }}>📷</a>
             </div>
 
-            {/* Mobile menu toggle */}
+            {/* Mobile hamburger toggle — visible on mobile only */}
             <button
               onClick={() => setMenuOpen(!menuOpen)}
+              aria-expanded={menuOpen}
+              aria-controls="mobile-menu"
               style={{
-                display: 'none',
+                display: 'flex',
                 flexDirection: 'column',
                 gap: '5px',
                 background: 'transparent',
                 border: 'none',
                 cursor: 'pointer',
-                padding: '0.5rem',
+                padding: '0.6rem',
+                minWidth: '44px',
+                minHeight: '44px',
               }}
             >
               {[1, 2, 3].map((i) => (
                 <div key={i} style={{
-                  width: '20px',
-                  height: '2px',
+                  width: '24px',
+                  height: '3px',
                   background: '#B99AEF',
                   borderRadius: '2px',
                   transition: 'all 0.3s',
@@ -191,16 +260,21 @@ export default function Header({ active }) {
 
       {/* Mobile menu overlay */}
       {menuOpen && (
-        <div style={{
-          position: 'fixed',
-          top: 0,
-          left: 0,
-          right: 0,
-          bottom: 0,
-          background: '#050505',
-          zIndex: 10000,
-          padding: '4rem 1rem 2rem',
-        }}>
+        <div
+          id="mobile-menu"
+          role="menu"
+          style={{
+            position: 'fixed',
+            top: 0,
+            left: 0,
+            right: 0,
+            bottom: 0,
+            background: '#050505',
+            zIndex: 10000,
+            padding: '4rem 1rem 2rem',
+            overflowY: 'auto',
+          }}
+        >
           <button
             onClick={() => setMenuOpen(false)}
             style={{
@@ -212,6 +286,9 @@ export default function Header({ active }) {
               color: '#B99AEF',
               fontSize: '1.5rem',
               cursor: 'pointer',
+              minWidth: '44px',
+              minHeight: '44px',
+              lineHeight: '1',
             }}
           >✕</button>
           <nav style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginTop: '2rem' }}>
@@ -219,7 +296,7 @@ export default function Header({ active }) {
               const isActive = active === item.href;
               return (
                 <Link key={item.href} href={item.href} onClick={() => setMenuOpen(false)} style={{
-                  padding: '0.75rem 1rem',
+                  padding: '0.9rem 1rem',
                   background: isActive ? 'rgba(66, 200, 193, 0.15)' : 'transparent',
                   border: isActive ? '1px solid #42C8C1' : '1px solid rgba(66, 200, 193, 0.3)',
                   borderRadius: '6px',
@@ -227,7 +304,10 @@ export default function Header({ active }) {
                   textDecoration: 'none',
                   fontSize: '1rem',
                   transition: 'all 0.2s',
-                  textAlign: 'center',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '0.6rem',
+                  minWidth: '44px',
                 }}>
                   {item.icon} {item.label}
                 </Link>
@@ -236,15 +316,20 @@ export default function Header({ active }) {
             <a href="https://3mpwrapp.ca" onClick={() => setMenuOpen(false)} style={{
               display: 'block',
               margin: '1rem 0 0',
-              padding: '0.75rem 1rem',
+              padding: '0.9rem 1rem',
               background: 'linear-gradient(135deg, #56328A 0%, #42C8C1 100%)',
               border: '2px solid #56328A',
               borderRadius: '6px',
               color: '#000000',
               textDecoration: 'none',
               fontWeight: 'bold',
-              fontSize: '0.9rem',
+              fontSize: '0.95rem',
               textAlign: 'center',
+              minWidth: '44px',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              gap: '0.6rem',
             }}>
               🔗 3mpwrapp — Sister Project
             </a>

@@ -114,9 +114,9 @@ export default function Memes() {
 
   if (loading) {
     return (
-      <div style={{ minHeight: '100vh', background: '#050505', color: '#F3F0F8', fontFamily: 'system-ui, -apple-system, sans-serif', padding: '2rem' }}>
+      <div style={{ minHeight: '100vh', background: '#050505', color: '#F3F0F8', fontFamily: 'system-ui, -apple-system, sans-serif', padding: 'clamp(1rem, 4vw, 2rem)' }}>
         <Header active="/memes" />
-        <div id="main-content" style={{ maxWidth: '800px', margin: '0 auto', textAlign: 'center', paddingTop: '4rem' }}>
+        <div id="main-content" style={{ maxWidth: '100%', width: '100%', textAlign: 'center', paddingTop: '4rem' }}>
           <h1 style={{ fontSize: 'clamp(2rem, 6vw, 4rem)', fontWeight: '900', marginBottom: '1rem', color: '#56328A' }}>Memes</h1>
           <p>Loading gallery...</p>
         </div>
@@ -126,9 +126,9 @@ export default function Memes() {
 
   if (error) {
     return (
-      <div style={{ minHeight: '100vh', background: '#050505', color: '#F3F0F8', fontFamily: 'system-ui, -apple-system, sans-serif', padding: '2rem' }}>
+      <div style={{ minHeight: '100vh', background: '#050505', color: '#F3F0F8', fontFamily: 'system-ui, -apple-system, sans-serif', padding: 'clamp(1rem, 4vw, 2rem)' }}>
         <Header active="/memes" />
-        <div id="main-content" style={{ maxWidth: '800px', margin: '0 auto' }}>
+        <div id="main-content" style={{ maxWidth: '100%', width: '100%' }}>
           <h1>Memes</h1>
           <p style={{ color: '#ff4444' }}>Error loading memes: {error}</p>
         </div>
@@ -137,14 +137,14 @@ export default function Memes() {
   }
 
   return (
-    <div style={{ minHeight: '100vh', background: '#050505', color: '#F3F0F8', fontFamily: 'system-ui, -apple-system, sans-serif' }}>
+    <div style={{ minHeight: '100vh', background: '#050505', color: '#F3F0F8', fontFamily: 'system-ui, -apple-system, sans-serif', padding: 'clamp(1rem, 4vw, 2rem)' }}>
       <Header active="/memes" />
 
       <a href="#main-content" className="skip-link" style={{ position: 'absolute', top: '-100px', left: 0, background: '#42C8C1', color: '#050505', padding: '0.75rem 1.5rem', zIndex: 10000, borderRadius: '0 0 8px 8px', textDecoration: 'none', fontWeight: 'bold' }}>
         Skip to main content
       </a>
 
-      <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '2rem' }} id="main-content">
+      <div style={{ maxWidth: '100%', width: '100%' }} id="main-content">
         <h1 style={{ fontSize: 'clamp(2rem, 6vw, 4rem)', fontWeight: '900', marginBottom: '0.5rem', color: '#56328A', textAlign: 'center' }}>
           Creative Resistance
         </h1>

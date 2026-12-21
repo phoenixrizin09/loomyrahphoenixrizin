@@ -8,11 +8,11 @@ export default function About() {
       background: 'linear-gradient(135deg, #050505 0%, #001a1a 50%, #050505 100%)',
       color: '#F3F0F8',
       fontFamily: 'system-ui, -apple-system, sans-serif',
-      padding: '2rem',
+      padding: 'clamp(1rem, 4vw, 2rem)',
     }}>
       <Header active="/about" />
 
-      <div style={{ maxWidth: '800px', margin: '0 auto' }} id="main-content">
+      <div style={{ maxWidth: '100%', width: '100%' }} id="main-content">
         <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
           <div style={{ fontSize: '4rem', marginBottom: '0.5rem' }}>ℹ️</div>
           <h1 style={{

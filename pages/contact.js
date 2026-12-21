@@ -17,10 +17,9 @@ export default function Contact() {
       background: 'linear-gradient(135deg, #050505 0%, #001a1a 50%, #050505 100%)',
       color: '#F3F0F8',
       fontFamily: 'system-ui, -apple-system, sans-serif',
-      padding: '2rem'
-    }}>
-      <div style={{ maxWidth: '800px', margin: '0 auto' }} id="main-content">
-        <Header active="/contact" />
+      padding: 'clamp(1rem, 4vw, 2rem)'
+    }} id="main-content">
+      <Header active="/contact" />
 
         <Link href="/" style={{ color: '#56328A', textDecoration: 'none', marginBottom: '2rem', display: 'inline-block' }}>
           ← Back to Home
@@ -237,7 +236,6 @@ export default function Contact() {
           </div>
         )}
       </div>
-    </div>
   );
 }
 

@@ -153,8 +153,8 @@
       "routeKeys": {
         "nxtPcategorySlug": "nxtPcategorySlug"
       },
-      "dataRouteRegex": "^/_next/data/9hM1RAPsC3kjN1MW44Ddw/memes/([^/]+?)\\.json$",
-      "namedDataRouteRegex": "^/_next/data/9hM1RAPsC3kjN1MW44Ddw/memes/(?<nxtPcategorySlug>[^/]+?)\\.json$"
+      "dataRouteRegex": "^/_next/data/bymzxZZIYejiyFvtZAPLJ/memes/([^/]+?)\\.json$",
+      "namedDataRouteRegex": "^/_next/data/bymzxZZIYejiyFvtZAPLJ/memes/(?<nxtPcategorySlug>[^/]+?)\\.json$"
     },
     {
       "page": "/memes/[categorySlug]/[memeSlug]",
@@ -162,8 +162,8 @@
         "nxtPcategorySlug": "nxtPcategorySlug",
         "nxtPmemeSlug": "nxtPmemeSlug"
       },
-      "dataRouteRegex": "^/_next/data/9hM1RAPsC3kjN1MW44Ddw/memes/([^/]+?)/([^/]+?)\\.json$",
-      "namedDataRouteRegex": "^/_next/data/9hM1RAPsC3kjN1MW44Ddw/memes/(?<nxtPcategorySlug>[^/]+?)/(?<nxtPmemeSlug>[^/]+?)\\.json$"
+      "dataRouteRegex": "^/_next/data/bymzxZZIYejiyFvtZAPLJ/memes/([^/]+?)/([^/]+?)\\.json$",
+      "namedDataRouteRegex": "^/_next/data/bymzxZZIYejiyFvtZAPLJ/memes/(?<nxtPcategorySlug>[^/]+?)/(?<nxtPmemeSlug>[^/]+?)\\.json$"
     }
   ],
   "rsc": {
