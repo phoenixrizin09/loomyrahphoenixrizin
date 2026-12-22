@@ -117,13 +117,13 @@ export default function Memes() {
       case 'x':
         return `https://x.com/intent/post?text=${text}&url=${url}`;
       case 'bluesky':
-        return `https://bsky.app/intent/compose?text=${encodeURIComponent(m.caption + ' ' + base + permalink(m))}`;
+        return `https://bsky.app/intent/compose?text=${encodeURIComponent(m.caption + ' ' + window.location.origin + permalink(m))}`;
       case 'mastodon': {
         const instance =
           typeof window !== 'undefined'
             ? localStorage.getItem('loomyrah_mastodon_instance') || 'mastodon.social'
             : 'mastodon.social';
-        return `https://${instance}/share?text=${encodeURIComponent(m.caption + ' ' + base + permalink(m))}`;
+        return `https://${instance}/share?text=${encodeURIComponent(m.caption + ' ' + window.location.origin + permalink(m))}`;
       }
       default:
         return permalink(m);
@@ -131,7 +131,8 @@ export default function Memes() {
   };
 
   const copyLink = async (m) => {
-    const base = typeof window !== 'undefined' ? window.location.origin : '';
+    if (typeof window === 'undefined') return;
+    const base = window.location.origin;
     const url = base + permalink(m);
     try {
       await navigator.clipboard.writeText(url);
@@ -151,10 +152,10 @@ export default function Memes() {
   };
 
   const randomMeme = () => {
-    if (memes.length === 0) return;
+    if (memes.length === 0 || typeof window === 'undefined') return;
     const idx = Math.floor(Math.random() * memes.length);
     const m = memes[idx];
-    const base = typeof window !== 'undefined' ? window.location.origin : '';
+    const base = window.location.origin;
     window.location.href = base + permalink(m);
   };
 
