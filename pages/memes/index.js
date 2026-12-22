@@ -1,7 +1,45 @@
-import { useState, useEffect, useCallback, useRef } from 'react';
+import React, { useState, useEffect, useCallback, useRef } from 'react';
 import Link from 'next/link';
 import Header from '../../components/Header';
 import SEO from '../../components/SEO';
+
+// Error Boundary — catches render errors in the memes gallery so a single
+// bad image or data entry never crashes the whole page.
+class MemesErrorBoundary extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = { hasError: false, error: null };
+  }
+  static getDerivedStateFromError(error) {
+    return { hasError: true, error };
+  }
+  componentDidCatch(error, errorInfo) {
+    console.error('Memes gallery error:', error, errorInfo);
+  }
+  render() {
+    if (this.state.hasError) {
+      return (
+        <div style={{
+          minHeight: '100vh', background: '#050505', color: '#F3F0F8',
+          fontFamily: 'system-ui, -apple-system, sans-serif',
+          padding: 'clamp(1rem, 4vw, 2rem)', textAlign: 'center'
+        }}>
+          <Header active="/memes" />
+          <div id="main-content" style={{ maxWidth: '100%', width: '100%', paddingTop: '4rem' }}>
+            <h1>Memes</h1>
+            <p style={{ color: '#ff4444', marginBottom: '1rem' }}>
+              Something went wrong loading memes: {this.state.error?.message || this.state.error}
+            </p>
+            <button onClick={() => this.setState({ hasError: false, error: null })}>
+              Try again
+            </button>
+          </div>
+        </div>
+      );
+    }
+    return this.props.children;
+  }
+}
 
 const CATEGORIES = [
   { name: '01 Memes & Satire', slug: 'memes-and-satire', label: 'Memes & Satire' },
@@ -151,6 +189,7 @@ export default function Memes() {
   }
 
   return (
+    <MemesErrorBoundary>
     <div style={{ minHeight: '100vh', background: '#050505', color: '#F3F0F8', fontFamily: 'system-ui, -apple-system, sans-serif', padding: 'clamp(1rem, 4vw, 2rem)' }}>
       <Header active="/memes" />
 
@@ -457,5 +496,6 @@ export default function Memes() {
         </div>
       </div>
     </div>
+    </MemesErrorBoundary>
   );
 }
