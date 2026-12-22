@@ -61,8 +61,8 @@ export default function Header({ active }) {
         }
         .header-top {
           display: flex;
-          alignItems: center;
-          justifyContent: space-between;
+          align-items: center;
+          justify-content: space-between;
           flex-wrap: wrap;
           gap: 0.5rem;
         }
@@ -71,52 +71,52 @@ export default function Header({ active }) {
           text-decoration: none;
           font-weight: 900;
           font-size: 1.25rem;
-          letterSpacing: -0.5px;
+          letter-spacing: -0.5px;
           text-shadow: 0 0 10px rgba(66, 200, 193, 0.5);
           min-width: 44px;
           display: flex;
-          alignItems: center;
+          align-items: center;
         }
         .desktop-nav {
           display: flex;
-          alignItems: center;
+          align-items: center;
           gap: 0.4rem;
-          flexWrap: wrap;
+          flex-wrap: wrap;
         }
         .desktop-social {
           display: flex;
-          alignItems: center;
+          align-items: center;
           gap: 0.4rem;
         }
         .mobile-toggle {
           display: none;
-          flexDirection: column;
+          flex-direction: column;
           gap: 5px;
           background: transparent;
           border: none;
           cursor: pointer;
           padding: 0.6rem;
-          minWidth: 44px;
-          minHeight: 44px;
+          min-width: 44px;
+          min-height: 44px;
         }
         .mobile-toggle div {
           width: 24px;
           height: 3px;
           background: #B99AEF;
-          borderRadius: 2px;
+          border-radius: 2px;
           transition: all 0.3s;
         }
         .nav-link {
           padding: 0.65rem 1rem;
           background: transparent;
           border: 1px solid rgba(66, 200, 193, 0.3);
-          borderRadius: 6px;
+          border-radius: 6px;
           color: #B99AEF;
           text-decoration: none;
-          fontSize: 0.88rem;
-          minWidth: 44px;
+          font-size: 0.88rem;
+          min-width: 44px;
           display: flex;
-          alignItems: center;
+          align-items: center;
           gap: 0.4rem;
           transition: all 0.2s;
         }
@@ -129,32 +129,32 @@ export default function Header({ active }) {
           padding: 0.65rem 1rem;
           background: transparent;
           border: 1px solid rgba(66, 200, 193, 0.3);
-          borderRadius: 6px;
+          border-radius: 6px;
           color: #56328A;
-          textDecoration: none;
-          fontSize: 1rem;
-          minWidth: 44px;
+          text-decoration: none;
+          font-size: 1rem;
+          min-width: 44px;
           display: flex;
-          alignItems: center;
-          justifyContent: center;
+          align-items: center;
+          justify-content: center;
           transition: all 0.2s;
         }
         .social-link.mail {
           color: #42C8C1;
         }
         .three-mpwrapp {
-          marginLeft: 0.5rem;
+          margin-left: 0.5rem;
           padding: 0.65rem 1rem;
           background: linear-gradient(135deg, #56328A 0%, #42C8C1 100%);
           border: 2px solid #56328A;
-          borderRadius: 6px;
+          border-radius: 6px;
           color: #000000;
-          textDecoration: none;
-          fontWeight: bold;
-          fontSize: 0.88rem;
-          minWidth: 44px;
+          text-decoration: none;
+          font-weight: bold;
+          font-size: 0.88rem;
+          min-width: 44px;
           display: flex;
-          alignItems: center;
+          align-items: center;
           gap: 0.4rem;
           transition: all 0.2s;
         }
@@ -186,7 +186,7 @@ export default function Header({ active }) {
           background: #050505;
           z-index: 10000;
           padding: 4rem 1rem 2rem;
-          overflowY: auto;
+          overflow-y: auto;
         }
         #mobile-menu .close-btn {
           position: absolute;
@@ -195,31 +195,31 @@ export default function Header({ active }) {
           background: transparent;
           border: none;
           color: #B99AEF;
-          fontSize: 1.5rem;
+          font-size: 1.5rem;
           cursor: pointer;
-          minWidth: 44px;
-          minHeight: 44px;
-          lineHeight: 1;
+          min-width: 44px;
+          min-height: 44px;
+          line-height: 1;
         }
         #mobile-menu nav {
           display: flex;
-          flexDirection: column;
+          flex-direction: column;
           gap: 0.5rem;
-          marginTop: 2rem;
+          margin-top: 2rem;
         }
         #mobile-menu .mobile-nav-link {
           padding: 0.9rem 1rem;
           background: transparent;
           border: 1px solid rgba(66, 200, 193, 0.3);
-          borderRadius: 6px;
+          border-radius: 6px;
           color: #B99AEF;
-          textDecoration: none;
-          fontSize: 1rem;
+          text-decoration: none;
+          font-size: 1rem;
           transition: all 0.2s;
           display: flex;
-          alignItems: center;
+          align-items: center;
           gap: 0.6rem;
-          minWidth: 44px;
+          min-width: 44px;
         }
         #mobile-menu .mobile-nav-link.active {
           background: rgba(66, 200, 193, 0.15);
@@ -232,16 +232,16 @@ export default function Header({ active }) {
           padding: 0.9rem 1rem;
           background: linear-gradient(135deg, #56328A 0%, #42C8C1 100%);
           border: 2px solid #56328A;
-          borderRadius: 6px;
+          border-radius: 6px;
           color: #000000;
-          textDecoration: none;
-          fontWeight: bold;
-          fontSize: 0.95rem;
-          textAlign: center;
-          minWidth: 44px;
+          text-decoration: none;
+          font-weight: bold;
+          font-size: 0.95rem;
+          text-align: center;
+          min-width: 44px;
           display: flex;
-          alignItems: center;
-          justifyContent: center;
+          align-items: center;
+          justify-content: center;
           gap: 0.6rem;
         }
 
@@ -257,10 +257,7 @@ export default function Header({ active }) {
         }
       `}</style>
 
-      <a
-        href="#main-content"
-        className="skip-link"
-      >
+      <a href="#main-content" className="skip-link">
         Skip to main content
       </a>
 
@@ -286,10 +283,7 @@ export default function Header({ active }) {
                   </Link>
                 );
               })}
-              <a
-                href="https://3mpwrapp.ca"
-                className="three-mpwrapp"
-              >
+              <a href="https://3mpwrapp.ca" className="three-mpwrapp">
                 🔗 3mpwrapp
               </a>
             </div>
@@ -332,10 +326,7 @@ export default function Header({ active }) {
 
       {menuOpen && (
         <div id="mobile-menu" role="menu">
-          <button
-            className="close-btn"
-            onClick={() => setMenuOpen(false)}
-          >
+          <button className="close-btn" onClick={() => setMenuOpen(false)}>
             ✕
           </button>
           <nav>

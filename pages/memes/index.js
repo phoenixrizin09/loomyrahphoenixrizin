@@ -31,7 +31,10 @@ export default function Memes() {
         return res.json();
       })
       .then((data) => {
-        setMemes(data);
+        const valid = Array.isArray(data)
+          ? data.filter((m) => m && m.slug && m.category_slug && m.filename)
+          : [];
+        setMemes(valid);
         setLoading(false);
       })
       .catch((err) => {
@@ -45,14 +48,15 @@ export default function Memes() {
   }, [activeCategory, filter]);
 
   const filteredMemes = memes.filter((m) => {
-    const catMatch = activeCategory === 'all' || m.category_slug === activeCategory;
+    const catMatch =
+      activeCategory === 'all' || (m.category_slug || '') === activeCategory;
     const term = filter.toLowerCase();
     const textMatch =
       !term ||
-      m.slug.includes(term) ||
-      m.alt.toLowerCase().includes(term) ||
-      m.caption.toLowerCase().includes(term) ||
-      m.filename.toLowerCase().includes(term);
+      (m.slug || '').toLowerCase().includes(term) ||
+      (m.alt || '').toLowerCase().includes(term) ||
+      (m.caption || '').toLowerCase().includes(term) ||
+      (m.filename || '').toLowerCase().includes(term);
     return catMatch && textMatch;
   });
 
