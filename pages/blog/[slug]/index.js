@@ -73,7 +73,147 @@ This is PhoenixRizin09's creative voice. And it's only getting louder.`
       },
     ],
   },
-};
+  'denial-not-strategy': {
+  title: 'Denial Is Not a Strategy',
+  date: 'December 12, 2026',
+  author: 'PhoenixRizin09',
+  readTime: '5 min read',
+  hero: 'denial-not-strategy',
+  sections: [
+    {
+      type: 'heading',
+      content: 'Denial Is Not a Strategy'
+    },
+    {
+      type: 'text',
+      content: `Why WSIB claim denials spike in winter — and what injured workers can do about it.
+
+  Pattern recognition from 847 affected workers across the 3mpwrapp injured worker user base.
+
+  Winter is when WSIB claim denials peak. Cold weather, holiday staffing gaps, year-end budget pressure — these create a perfect storm for injured workers whose claims get rejected right when they need support most.
+
+  **What the data shows:**
+  - Denials cluster in December-January across all injury types
+  - Mental stress claims face the highest denial rates (approaching 77% denial for chronic mental stress)
+  - Many denials cite "insufficient medical evidence" — often because workers don't know what documentation WSIB requires
+  - Appeal success rates improve dramatically with representation
+
+  **What you can do:**
+  1. Document everything — dates, symptoms, conversations with your employer and WSIB
+  2. Get your doctor on record early — specific work restrictions, not just "can't work"
+  3. Don't accept the first denial — appeal deadlines are strict
+  4. Connect with the Injured Workers Action Group or your local support network
+  5. Use the 3mpwrapp advocacy tools to track your claim and deadlines
+
+  You don't have to navigate this alone. The system is complex, but you have rights — and there are people who can help you exercise them.` 
+    },
+  ],
+  },
+  'flywheel-effect': {
+  title: 'The Flywheel Effect',
+  date: 'December 10, 2026',
+  author: 'PhoenixRizin09',
+  readTime: '6 min read',
+  hero: 'flywheel-effect',
+  sections: [
+    {
+      type: 'heading',
+      content: 'The Flywheel Effect'
+    },
+    {
+      type: 'text',
+      content: `How 3mpwrapp flywheels compound across every user base — injured workers, disability advocates, seniors, and creative resistance. Small actions, exponential results.
+
+  **The concept:** A flywheel takes heavy effort to start turning. But once it's moving, each rotation makes the next one easier. Momentum builds. Small, consistent actions compound into unstoppable force.
+
+  **3mpwrapp's three flywheels:**
+
+  **Injured Workers Flywheel:** Each successful claim → more workers know their rights → more appeals filed → more precedents set → better outcomes for everyone → more workers come forward.
+
+  **Disability Advocacy Flywheel:** Each accessibility win → more awareness → more policy pressure → more accommodations → more participation → stronger collective voice.
+
+  **Seniors Flywheel:** Each resource shared → more seniors connected → more community support → less isolation → better health outcomes → more advocacy energy.
+
+  **Creative Resistance Flywheel:** Each meme shared → more people see the truth → more conversations → more art created → more resistance → more change.
+
+  **The key insight:** You don't need to move the whole flywheel. You just need to push it once. Then push it again tomorrow. The momentum builds itself.`
+
+    },
+  ],
+  },
+  'memes-my-rules': {
+  title: 'My Memes, My Rules',
+  date: 'December 8, 2026',
+  author: 'PhoenixRizin09',
+  readTime: '3 min read',
+  hero: 'memes-my-rules',
+  sections: [
+    {
+      type: 'heading',
+      content: 'My Memes, My Rules'
+    },
+    {
+      type: 'text',
+      content: `Why I create my own memes. Personal creative resistance spanning every 3mpwrapp user base.
+
+  Memes aren't decoration. They're communication. They're resistance. They're the language of people who've been told their stories don't matter.
+
+  **Why I make them:**
+
+  **Because humour breaks isolation.** When you've been denied, dismissed, pushed through a system that treats you like a file number, a meme can say in one image what takes 2,000 words to explain. It makes someone feel seen when they've felt invisible for years.
+
+  **Because systems take themselves too seriously.** Bureaucracy loves solemnity. It thrives on gravity and formality. A well-placed meme punctures that self-importance. It says: we see you, we see your games, and we're not fooled.
+
+  **Because art is how we survive.** Injured workers, disabled people, seniors, everyone the system has forgotten — we've always made art to process what we're living through. Memes are just the latest medium.
+
+  **All 344 memes in the LOOMYRAH gallery are ones I made.** Each one is a small act of creative resistance. Each one says: I'm still here. I'm still fighting. And I'm not doing it alone.
+
+  Make your own memes. Tell your own stories. The system doesn't get to define your narrative — you do.`
+
+    },
+  ],
+  },
+  'bill-105': {
+  title: 'Bill 105: Chronic Stress & the Workplace',
+  date: 'December 5, 2026',
+  author: 'PhoenixRizin09',
+  readTime: '7 min read',
+  hero: 'bill-105',
+  sections: [
+    {
+      type: 'heading',
+      content: 'Bill 105: Chronic Stress & the Workplace'
+    },
+    {
+      type: 'text',
+      content: `Ontario's Bill 105 — the Protecting Ontario's Workers and Economic Resilience Act — passed on December 7, 2026 (72-41). But here's what matters for injured workers: **it did NOT change WSIB benefits.**
+
+  **What happened:**
+
+  The original Bill 105 included Schedule 9 — changes to the Workplace Safety and Insurance Act that would have:
+  - Removed the 72-month lock-in rule (letting WSIB keep reviewing your benefits indefinitely)
+  - Raised LOE from 85% to 90%
+  - Extended benefits past age 65
+  - Added new offsets against other benefits
+
+  **Schedule 9 was voted down in committee on December 1-2.** It never made it to third reading.
+
+  **What passed:**
+  - Bill 105 became law without Schedule 9
+  - The WSIA operates exactly as before
+  - The 72-month lock-in survives
+  - LOE stays at 85%
+  - Benefits still stop at 65 (with limited exceptions)
+
+  **What this means for you:**
+  If you're on WSIB benefits, nothing changed because of Bill 105. Your lock-in protection is intact. Your LOE rate is unchanged. Your age-65 cutoff is unchanged.
+
+  **But watch what comes next.** The government said they'll revisit care-worker coverage "in the new year." And benefit changes could be reintroduced in future legislation. Stay connected. Stay organized. Don't let them slip changes through when no one's watching.`
+
+    },
+  ],
+  },
+  };
 
 export default function BlogPost({ post, slug }) {
   return (
