@@ -41,7 +41,7 @@ export default function Blog() {
           flexDirection: 'column',
           gap: '1.5rem',
         }}>
-          {blogPosts.map((post) => (
+          {[...blogPosts].sort((a, b) => new Date(b.date) - new Date(a.date)).map((post) => (
             <div key={post.slug} style={{
               background: 'rgba(255,255,255,0.03)',
               border: '1px solid #333',
