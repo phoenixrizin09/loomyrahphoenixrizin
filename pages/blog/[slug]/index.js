@@ -339,7 +339,7 @@ Before making assumptions, maybe do your research and actually listen to those l
         type: 'text',
         content: `It's hard to get on disability. Forms, medical evidence, assessments, denials, delays, mazes. Policies omitting factual evidence, hoping you'll give up. You prove suffering to strangers, then prove it again at review.
 
-Appeals overturn a large share of denials — which means people were right and still had to fight. The Disability Tax Credit gate keeps most eligible people out before approval even starts. The Canada Disability Benefit, capped at $204.20/month from June 2027, is DTC-gated — most eligible people never complete the DTC application.`
+Appeals overturn a large share of denials — which means people were right and still had to fight. The Disability Tax Credit gate keeps most eligible people out before approval even starts. The Canada Disability Benefit, capped at $204.20/month (July 2026 to June 2027), is DTC-gated — most eligible people never complete the DTC application.`
       },
       {
         type: 'heading',
