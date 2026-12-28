@@ -1,7 +1,6 @@
-name = "injured-workers-unite"
-type = "javascript"
+name = "loomyrahphoenixrizin"
 compatibility_date = "2025-11-14"
 pages_build_output_dir = "out"
 
 [env.production]
-name = "injured-workers-unite"
+name = "loomyrahphoenixrizin"
