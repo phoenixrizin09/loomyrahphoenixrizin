@@ -304,7 +304,250 @@ If you're waiting too — for answers, for help, for your life to move again —
       },
     ],
   },
-  };
+  'stigma-exposed': {
+    title: "Stigma Exposed: Disability Isn't a Free Ride",
+    date: 'December 28, 2026',
+    author: 'PhoenixRizin09',
+    readTime: '11 min read',
+    hero: 'stigma-exposed',
+    sections: [
+      {
+        type: 'heading',
+        content: "Stigma Exposed: Disability Isn't a Free Ride"
+      },
+      {
+        type: 'text',
+        content: `Being on disability ISN'T a free ride.
+
+Before making assumptions, maybe do your research and actually listen to those living it. We are ALL one moment away from life-altering circumstances. One injury, one illness, one fall, one diagnosis — and the life you planned is gone.
+
+27% of Canadians aged 15+ — 8.0 million people — had a disability in 2022 (Statistics Canada, Canadian Survey on Disability 2022). 72% experienced accessibility barriers, 37% attitudinal barriers. Disability isn't rare. Stigma is common.`
+      },
+      {
+        type: 'heading',
+        content: 'Society Expects a Story That Isn\'t True'
+      },
+      {
+        type: 'text',
+        content: `Society expects disabled people to be grateful, quiet, inspiring, or invisible. Work full-time or admit you're not trying. Need help but never be a burden. Be sick enough to deserve support, but well enough to do everything yourself.`
+      },
+      {
+        type: 'heading',
+        content: 'Getting on Disability Is Hard'
+      },
+      {
+        type: 'text',
+        content: `It's hard to get on disability. Forms, medical evidence, assessments, denials, delays, mazes. Policies omitting factual evidence, hoping you'll give up. You prove suffering to strangers, then prove it again at review.
+
+Appeals overturn a large share of denials — which means people were right and still had to fight. The Disability Tax Credit gate keeps most eligible people out before approval even starts. The Canada Disability Benefit, capped at $204.20/month from June 2027, is DTC-gated — most eligible people never complete the DTC application.`
+      },
+      {
+        type: 'heading',
+        content: 'Waiting Is a Full-Time Job'
+      },
+      {
+        type: 'text',
+        content: `Long wait times to see a doctor or specialist. Ontario's estimated wait from GP referral to treatment was 19.2 weeks in 2025 — the shortest province, still over four months. Nationally, the wait rose from 28.6 weeks in 2025 to 30.7 weeks in 2026 (Fraser Institute, Waiting Your Turn). Over 2.5 million Ontarians don't have a family doctor. Northern and rural people travel farther and wait longer.
+
+While waiting, conditions worsen. Pain doesn't pause for waitlists.`
+      },
+      {
+        type: 'heading',
+        content: 'Medication Trial and Error'
+      },
+      {
+        type: 'text',
+        content: `Try this. That didn't work, try that. Side effects, dose changes, withdrawals, new prescriptions. Trial and error is the treatment plan for many conditions — each trial costs time, energy, and hope.
+
+Coverage is formulary-only. If the drug that works isn't listed, your prescriber must apply for Exceptional Access. 56% of disabled Canadians reported unmet needs for aids, devices, medication or healthcare, and cost was the main reason (Statistics Canada).`
+      },
+      {
+        type: 'heading',
+        content: 'The Math Doesn\'t Survive'
+      },
+      {
+        type: 'text',
+        content: `Once-a-month pay is terrible. Not enough to truly survive.
+
+ODSP single maximum is $1,436 a month (Ontario.ca, effective July 1, 2026 — $825 basic needs + up to $611 shelter). Average one-bedroom rent in Thunder Bay is about $1,173 (CMHC 2025). That leaves $263 — before utilities, food, medication, transportation, phone, hydro, laundry, basic needs. At new-tenant rates (~$1,345), it leaves $91.
+
+High rent and expenses don't care about benefit rates. Food banks report one in three users is a person with a disability (Feed Ontario Hunger Report 2025). Legislated poverty is policy, not personal failure.`
+      },
+      {
+        type: 'heading',
+        content: 'Accommodation on Paper'
+      },
+      {
+        type: 'text',
+        content: `Hardly any employers truly accommodate. "Find a job that can accommodate your situation" assumes those jobs are waiting. Employment for disabled Canadians is 46.4% versus 66.2% without disability (Statistics Canada, 2024), and accommodation needs often go unmet. Average hourly wages: $34.96 vs $36.72.
+
+Many of us loved our jobs. My job was a passion, a big part of me. Losing it gutted me. I wish I could put on my scrubs and be with my clients. My terrible back, my fall risk, my body say otherwise. Needing help managing home and personal care isn't laziness. It's reality.
+
+A good day isn't proof you can work every day. Fluctuating conditions don't fit rigid schedules.`
+      },
+      {
+        type: 'heading',
+        content: 'The Daily Work Nobody Counts'
+      },
+      {
+        type: 'text',
+        content: `Appointments, paperwork, phone calls, advocating while exhausted. Managing pain, fatigue, brain fog. Recovery while help is delayed. Loneliness watching everyone else's life move while yours hangs in the balance.
+
+Advocating for yourself while disabled is unpaid work. Necessary, unseen, exhausting.`
+      },
+      {
+        type: 'heading',
+        content: 'One Moment Away'
+      },
+      {
+        type: 'text',
+        content: `283,000 injury hospitalizations in Canada in 2023-24 (CIHI). Falls, collisions, workplace injuries, sudden illness. Nobody plans to become disabled. Everybody is one moment away.
+
+So before you judge someone on disability, ask: could I survive on $263 after rent? Could I wait months in pain? Could I prove my suffering on repeat and still be called lazy?`
+      },
+      {
+        type: 'heading',
+        content: 'What Would Actually Help'
+      },
+      {
+        type: 'text',
+        content: `Believe people. Accommodate for real. Benefits that cover survival. Accessible, affordable housing. Healthcare without endless waits. Help without a maze. Dignity without proving suffering forever.
+
+Disabled people are not waiting for a free ride. We're surviving systems that make survival harder than it has to be.`
+      },
+      {
+        type: 'heading',
+        content: 'The Budget, in Plain Math'
+      },
+      {
+        type: 'text',
+        content: `ODSP single maximum: $1,436/month. Thunder Bay average one-bedroom: $1,173, new-tenant units $1,345.
+
+$1,436 - $1,173 = $263 left. At $1,345 rent: $91 left.
+
+Then hydro, phone, food, transportation, laundry, toiletries, medication not covered. Grocery prices rose 13.9% from 2022-2025 (Statistics Canada). Feed Ontario: over 1 million people used food banks in 2024-25, 1 in 3 were people with disabilities.
+
+That is not a free ride. That is legislated poverty with arithmetic.`
+      },
+      {
+        type: 'heading',
+        content: 'Invisible Doesn\'t Mean Imaginary'
+      },
+      {
+        type: 'text',
+        content: `You can't see chronic pain, fatigue, brain fog, PTSD, dizziness, fall risk. A good day is not cured. Smiling in a photo is not proof someone can work full-time. Fluctuating conditions mean capacity changes hour to hour.
+
+Medical gaslighting makes it worse: disbelieved, dismissed, told it's anxiety, weight, attitude. People delay care after being shamed, then get blamed for getting sicker.`
+      },
+      {
+        type: 'heading',
+        content: 'Disability Costs Extra'
+      },
+      {
+        type: 'text',
+        content: `Devices, mobility aids, special diet, extra laundry, transportation to appointments, home help, heating, cooling. Poverty measures exclude disability costs, so official poverty understates real poverty. 56% reported unmet aid/medication/healthcare needs, cost the main barrier.`
+      },
+      {
+        type: 'heading',
+        content: 'Clawbacks Punish Trying'
+      },
+      {
+        type: 'text',
+        content: `Try to work, earnings clawed back. Save, asset limits punish it. Partner earns, benefits cut. The system says get ahead, then taxes disability income harder than wages. Canada Disability Benefit max $204.20/month is DTC-gated; most eligible people never complete the DTC application.`
+      },
+      {
+        type: 'heading',
+        content: 'Housing, North, Digital'
+      },
+      {
+        type: 'text',
+        content: `Accessible units scarce, waitlists years, shelter portion lost when housing lost. Northern/rural: travel for specialists, weather, no transit, small-town privacy gone. Digital-only forms assume internet, printer, phone minutes, energy to navigate portals while sick.`
+      },
+      {
+        type: 'heading',
+        content: 'Nobody Has Time to See It — Until It\'s Them'
+      },
+      {
+        type: 'text',
+        content: `People are busy working. No time to follow policy changes, how they affect outcomes, or the whole process of dealing with symptoms day after day. Mainstream coverage skips the maze. So nobody truly knows or understands unless they're in this kind of situation.
+
+And even then — this system is not designed to truly help the less privileged. Underserved, less fortunate people always get the shitty end of the stick. Less money means less care, longer waits, worse housing, fewer choices, more stigma. Privilege buys speed, advocacy, and belief. Poverty buys delay, doubt, and denial.
+
+That's not an accident. That's design.`
+      },
+      {
+        type: 'heading',
+        content: 'Nothing About Us Without Us'
+      },
+      {
+        type: 'text',
+        content: `Non-disabled people shouldn't be the ones deciding what is and isn't accessible. Accessibility designed without disabled people fails disabled people. Lived experience is expertise.`
+      },
+      {
+        type: 'heading',
+        content: 'Pills That Are Hard to Swallow'
+      },
+      {
+        type: 'text',
+        content: `Letting go of a 'normal' life. Illness changing how people treat you. Doing everything right and still getting worse. Maybe never symptom or pain free again. Doctors don't always help. Constantly feeling behind loved ones. Making peace with progressive chronic illness while limitations limit more choices — grief is part of disability nobody budgets for.`
+      },
+      {
+        type: 'heading',
+        content: 'Diagnosis Limbo'
+      },
+      {
+        type: 'text',
+        content: `A lot of disabled people can't work because getting diagnosed and adequate treatment takes years — sometimes a decade, sometimes a 2-year wait just to see one specialist. Stuck in limbo through zero fault of their own, judged for not working while waiting for the system to name what's wrong.
+
+Trying to "overcome" disability by pushing through is often the fastest track to becoming more disabled. Accommodating yourself is how baseline improves. The only people who truly understand constant pain are people in constant pain.`
+      },
+      {
+        type: 'heading',
+        content: 'Try Living It for a Month'
+      },
+      {
+        type: 'text',
+        content: `Live on $1,436. Pay $1,173 rent. Wait months for care. Trial medications. Prove your suffering on repeat. Then tell us it's a free ride.`
+      },
+      {
+        type: 'heading',
+        content: 'Call to Action'
+      },
+      {
+        type: 'text',
+        content: `Believe people. Accommodate for real. Share this. Contact your MPP/MP about ODSP rates, wait times, housing. Hire inclusively. Donate to food banks. Listen to those living it.
+
+We are ALL one moment away from life-altering circumstances.
+
+Illuminate Truth. Challenge Power. Break Stigmas. Empower Humanity.
+
+— phoenixrizin09 / LOOMYRAH`
+      },
+      {
+        type: 'heading',
+        content: 'Sources'
+      },
+      {
+        type: 'text',
+        content: `Statistics Canada, Canadian Survey on Disability 2022: https://www150.statcan.gc.ca/n1/daily-quotidien/231201/dq231201b-eng.pdf
+Fraser Institute, Waiting Your Turn 2026: https://www.fraserinstitute.org/sites/default/files/2026-11/waiting-your-turn-2026_0.pdf
+Fraser Institute, Waiting Your Turn 2025: https://www.fraserinstitute.org/sites/default/files/2025-12/waiting-your-turn-2025-17913.pdf
+Ontario ODSP: http://www.ontario.ca/page/income-support-odsp
+ODSP drug benefits: http://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/98-drug-benefits
+CMHC Thunder Bay rental: https://www03.cmhc-schl.gc.ca/hmip-pimh/en/TableMapChart/TableMatchingCriteria?GeographyType=MetropolitanMajorArea&GeographyId=2240&CategoryLevel1=Primary%20Rental%20Market&CategoryLevel2=Summary%20Statistics&RowField=TIMESERIES
+Maytree Welfare in Canada: https://maytree.com/changing-systems/data-measuring/welfare-in-canada/ontario/
+Canada Disability Benefit: https://www.canada.ca/en/employment-social-development/news/2025/06/canada-disability-benefit.html
+Feed Ontario Hunger Report: https://feedontario.ca/hunger-report-2025/
+CIHI injury hospitalizations: https://www.cihi.ca/en/injury-and-trauma-emergency-department-and-hospitalization-statistics
+OHRC duty to accommodate: https://www.ohrc.on.ca/en/policy-statement-duty-accommodate-under-ontario-human-rights-code
+Statistics Canada food affordability: https://www.statcan.gc.ca/o1/en/plus/9354-food-availability-and-affordability-canada
+OMA northern physician shortages: https://dev.oma-epi.oma.org/siteassets/oma/media/pagetree/advocacy/political-action/provincial-advocacy/pre-budget-submission/2025-26-oma-pre-budget-submission.pdf
+Statistics Canada, Labour market characteristics 2024: https://statcan.gc.ca/n1/daily-quotidien/250514/dq250514b-eng.htm
+Feed Ontario, 1 in 3 food bank users have disabilities: https://feedontario.ca/story/hunger-has-many-faces-people-with-disabilities/`
+      },
+    ],
+  },
+};
 
 export default function BlogPost({ post, slug }) {
   return (
