@@ -213,6 +213,97 @@ This is PhoenixRizin09's creative voice. And it's only getting louder.`
     },
   ],
   },
+  'still-waiting': {
+    title: 'Still Waiting: 5 Years, 10 Months',
+    date: 'December 27, 2026',
+    author: 'PhoenixRizin09',
+    readTime: '7 min read',
+    hero: 'still-waiting',
+    sections: [
+      {
+        type: 'heading',
+        content: 'Still Waiting: 5 Years, 10 Months'
+      },
+      {
+        type: 'text',
+        content: `5 years, 10 months.
+
+That's how long I've been waiting for answers. For help. For my life to stop hanging in the balance.
+
+By my 40th birthday, it will be 6 years.
+
+I'm not writing this for pity. I'm writing it because silence is lonely too.`
+      },
+      {
+        type: 'heading',
+        content: 'Loneliness'
+      },
+      {
+        type: 'text',
+        content: `Loneliness isn't just being alone. It's watching everyone else still having their lives — working, planning, moving forward — while yours is stuck in a waiting room that never calls your name.
+
+You start to feel invisible. Not because you stopped existing, but because the world kept going without you.`
+      },
+      {
+        type: 'heading',
+        content: 'My job was a passion'
+      },
+      {
+        type: 'text',
+        content: `My job was a passion. It definitely was a big part of me. Losing that absolutely gutted me.
+
+I wish I could just put on my scrubs and be with my clients. But the sad reality is I'm a fall risk. My back is terrible due to workplace injuries. I need help, trying to manage day-to-day home and personal care, trying to adjust to this foreign new life.
+
+Recovery isn't a straight line. Healing isn't either — especially when the help you need doesn't come, or comes so slowly you have to fight for every piece of it.
+
+Some days I push. Some days my body says no. Both of those days are real, and neither one means I'm not trying.`
+      },
+      {
+        type: 'heading',
+        content: "It shouldn't be this hard"
+      },
+      {
+        type: 'text',
+        content: `Getting the help we're truly supposed to be receiving shouldn't be this hard.
+
+Gosh darn policies. Omitting factual evidence. They'd rather deny, delay, get you lost in a maze in hopes that you'll give up.
+
+Life shouldn't be this way. It's unfair. Cruel. Most basic human needs aren't even met. Forced into legislated poverty.
+
+So I push myself to advocate. To get better help. To be heard.
+
+And then I wait. Long, long waits to hear back. Wait for answers. Wait for decisions. Wait for someone to see the whole person, not just a file.
+
+Advocating for yourself while you're injured and exhausted is its own kind of work — unpaid, unseen, and necessary.`
+      },
+      {
+        type: 'heading',
+        content: 'What keeps me going'
+      },
+      {
+        type: 'text',
+        content: `My voice. Making things with my hands when I can. Community. Telling the truth out loud, even when it's uncomfortable.
+
+Illuminate Truth. Challenge Power. Break Stigmas. Empower Humanity.
+
+That's not just words on a website. That's how I get through the waiting.`
+      },
+      {
+        type: 'heading',
+        content: 'Still here'
+      },
+      {
+        type: 'text',
+        content: `5 years, 10 months. Still waiting for answers. Still waiting for help.
+
+Still here. Still healing. Still pushing.
+
+If you're waiting too — for answers, for help, for your life to move again — you're not invisible to me.
+
+— phoenixrizin09 / LOOMYRAH`
+      },
+    ],
+  },
   };
 
 export default function BlogPost({ post, slug }) {
