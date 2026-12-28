@@ -165,7 +165,7 @@ export default function Memes() {
         <Header active="/memes" />
       <SEO
         title="Memes (Original Gallery)"
-        description="Memes & satire by phoenixrizin09 — injured worker, advocate, maker of 3mpwrapr. 344 memes across 6 categories. Share freely with credit."
+        description="Memes & satire by phoenixrizin09 — injured worker, advocate, maker of 3mpwrapp. 344 memes across 6 categories. Share freely with credit."
         image="/images/og-memes.png"
         url="/memes"
       />

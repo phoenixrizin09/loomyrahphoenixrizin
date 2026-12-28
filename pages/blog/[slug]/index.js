@@ -16,7 +16,7 @@ const postContent = {
 
 LOOMYRAH is born from injured worker activism, creative resistance, and the flat-out refusal to let broken systems define our stories. This isn't a corporate platform. It's personal. It's mine. It's ours.
 
-I'm PhoenixRizin09 — injured worker, advocate, maker of 3mpwrapr, and creator of LOOMYRAH.`
+I'm PhoenixRizin09 — injured worker, advocate, maker of 3mpwrapp, and creator of LOOMYRAH.`
 
       },
       {

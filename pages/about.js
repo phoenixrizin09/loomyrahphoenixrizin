@@ -14,7 +14,7 @@ export default function About() {
       <Header active="/about" />
       <SEO
         title="About"
-        description="Lissa's story — injured worker, advocate, maker of 3mpwrapr. The LOOMYRAH origin, mission, vision, and core values."
+        description="Lissa's story — injured worker, advocate, maker of 3mpwrapp. The LOOMYRAH origin, mission, vision, and core values."
         image="/images/og-about.png"
         url="/about"
       />
