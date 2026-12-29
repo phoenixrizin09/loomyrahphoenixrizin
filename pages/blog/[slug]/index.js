@@ -554,7 +554,7 @@ CIHI injury hospitalizations: https://www.cihi.ca/en/injury-and-trauma-emergency
 OHRC duty to accommodate: https://www.ohrc.on.ca/en/policy-statement-duty-accommodate-under-ontario-human-rights-code
 Statistics Canada food affordability: https://www.statcan.gc.ca/o1/en/plus/9354-food-availability-and-affordability-canada
 OMA northern physician shortages: https://dev.oma-epi.oma.org/siteassets/oma/media/pagetree/advocacy/political-action/provincial-advocacy/pre-budget-submission/2025-26-oma-pre-budget-submission.pdf
-Statistics Canada, Labour market characteristics 2024: https://statcan.gc.ca/n1/daily-quotidien/250514/dq250514b-eng.htm
+Statistics Canada, Labour market characteristics 2024: https://www150.statcan.gc.ca/n1/daily-quotidien/250514/dq250514b-eng.htm
 Feed Ontario, 1 in 3 food bank users have disabilities: https://feedontario.ca/story/hunger-has-many-faces-people-with-disabilities/`
       },
     ],
