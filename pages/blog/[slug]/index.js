@@ -537,6 +537,18 @@ Illuminate Truth. Challenge Power. Break Stigmas. Empower Humanity.
       },
       {
         type: 'heading',
+        content: 'Finances, Affordability, Living Well — Widespread, Everywhere'
+      },
+      {
+        type: 'text',
+        content: `Finances, affordability, living well — widespread, everywhere. Local, provincial, Canada-wide, worldwide. All user bases are at a disadvantage: injured workers, persons with disabilities, elderly, veterans, families, caregivers, advocates, Indigenous communities. Primarily accommodations and accessibility. None of it is a free ride. It's constant struggles of legislated poverty, policies, malfeasance.
+
+Everyone deserves better. There must be compassion. We are all human. We're all a moment away from facing these similarities.
+
+Stop this stigma. Actually listen, understand, comprehend. There are bigger issues with this system as it leaves people falling through the cracks.`
+      },
+      {
+        type: 'heading',
         content: 'Sources'
       },
       {
