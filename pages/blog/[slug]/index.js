@@ -375,18 +375,6 @@ High rent and expenses don't care about benefit rates. Food banks report one in 
       },
       {
         type: 'heading',
-        content: 'Accommodation on Paper'
-      },
-      {
-        type: 'text',
-        content: `Hardly any employers truly accommodate. "Find a job that can accommodate your situation" assumes those jobs are waiting. Employment for disabled Canadians is 46.4% versus 66.2% without disability (Statistics Canada, 2024), and accommodation needs often go unmet. Average hourly wages: $34.96 vs $36.72.
-
-Many of us loved our jobs. My job was a passion, a big part of me. Losing it gutted me. I wish I could put on my scrubs and be with my clients. My terrible back, my fall risk, my body say otherwise. Needing help managing home and personal care isn't laziness. It's reality.
-
-A good day isn't proof you can work every day. Fluctuating conditions don't fit rigid schedules.`
-      },
-      {
-        type: 'heading',
         content: 'The Daily Work Nobody Counts'
       },
       {
@@ -503,11 +491,19 @@ Trying to "overcome" disability by pushing through is often the fastest track to
       },
       {
         type: 'heading',
-        content: 'My Section: I Tried. I Keep Trying.'
+        content: 'Accommodation on Paper — I Tried. I Keep Trying.'
       },
       {
         type: 'text',
-        content: `I've actively participated in the return-to-work program, and kept getting pulled off work due to unpredictability, flare-ups, and high pain levels.
+        content: `Hardly any employers truly accommodate. "Find a job that can accommodate your situation" assumes those jobs are waiting. Employment for disabled Canadians is 46.4% versus 66.2% without disability (Statistics Canada, 2024), and accommodation needs often go unmet. Average hourly wages: $34.96 vs $36.72.
+
+Many of us loved our jobs. My job was a passion, a big part of me. Losing it gutted me. I wish I could put on my scrubs and be with my clients. My terrible back, my fall risk, my body say otherwise. Needing help managing home and personal care isn't laziness. It's reality.
+
+A good day isn't proof you can work every day. Fluctuating conditions don't fit rigid schedules.
+
+---
+
+I've actively participated in the return-to-work program, and kept getting pulled off work due to unpredictability, flare-ups, and high pain levels.
 
 I self-signed up for vocational rehab for over 3 years. I wasn't able to get past the 2-hour or the 4-hour requirement. My vocational rehab counsellor told me I required too many accommodations, that I'm not a competitive person for the workforce. Program stopped until I can get with specialists to help me. I've been waiting a year and a half, almost 2 years so far, and still no appointment.
 
@@ -529,7 +525,9 @@ That's not a free ride. That's trying, being pulled off, trying again, being tol
       },
       {
         type: 'text',
-        content: `Believe people. Accommodate for real. Share this. Contact your MPP/MP about ODSP rates, wait times, housing. Hire inclusively. Donate to food banks. Listen to those living it.
+        content: `Take the time to listen to people that are actively fighting day in and out. Accommodations, accessibility needs to be at the forefront — not an afterthought, full stop. And this is about all people — elderly, aboriginal, veterans, pwds, injured workers, caregivers, families, advocates, public.
+
+Believe people. Accommodate for real. Share this. Contact your MPP/MP about ODSP rates, wait times, housing. Hire inclusively. Donate to food banks. Listen to those living it.
 
 We are ALL one moment away from life-altering circumstances.
 
