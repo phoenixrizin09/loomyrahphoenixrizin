@@ -453,7 +453,7 @@ Medical gaslighting makes it worse: disbelieved, dismissed, told it's anxiety, w
       },
       {
         type: 'text',
-        content: `Try to work, earnings clawed back. Save, asset limits punish it. Partner earns, benefits cut. The system says get ahead, then taxes disability income harder than wages. Canada Disability Benefit max $204.20/month is DTC-gated; most eligible people never complete the DTC application.`
+        content: `Try to work, earnings clawed back. Save, asset limits punish it. Partner earns, benefits cut. The system says get ahead, then taxes disability income harder than wages. Canada Disability Benefit max $204.20/month (July 2026 to June 2027) is DTC-gated; most eligible people never complete the DTC application.`
       },
       {
         type: 'heading',
@@ -500,6 +500,20 @@ That's not an accident. That's design.`
         content: `A lot of disabled people can't work because getting diagnosed and adequate treatment takes years — sometimes a decade, sometimes a 2-year wait just to see one specialist. Stuck in limbo through zero fault of their own, judged for not working while waiting for the system to name what's wrong.
 
 Trying to "overcome" disability by pushing through is often the fastest track to becoming more disabled. Accommodating yourself is how baseline improves. The only people who truly understand constant pain are people in constant pain.`
+      },
+      {
+        type: 'heading',
+        content: 'My Section: I Tried. I Keep Trying.'
+      },
+      {
+        type: 'text',
+        content: `I've actively participated in the return-to-work program, and kept getting pulled off work due to unpredictability, flare-ups, and high pain levels.
+
+I self-signed up for vocational rehab for over 3 years. I wasn't able to get past the 2-hour or the 4-hour requirement. My vocational rehab counsellor told me I required too many accommodations, that I'm not a competitive person for the workforce. Program stopped until I can get with specialists to help me. I've been waiting a year and a half, almost 2 years so far, and still no appointment.
+
+In the meantime I have to do what I can, when my body allows it.
+
+That's not a free ride. That's trying, being pulled off, trying again, being told you're too much to accommodate, then waiting years for help that hasn't come.`
       },
       {
         type: 'heading',
