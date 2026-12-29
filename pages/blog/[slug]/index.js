@@ -495,7 +495,7 @@ Trying to "overcome" disability by pushing through is often the fastest track to
       },
       {
         type: 'text',
-        content: `Hardly any employers truly accommodate. "Find a job that can accommodate your situation" assumes those jobs are waiting. Employment for disabled Canadians is 46.4% versus 66.2% without disability (Statistics Canada, 2024), and accommodation needs often go unmet. Average hourly wages: $34.96 vs $36.72.
+        content: `Hardly any employers truly accommodate. "Find a job that can accommodate your situation" assumes those jobs are waiting. Employment for disabled Canadians is 46.4% versus 66.2% without disability (Statistics Canada, 2024), and accommodation needs often go unmet. Average hourly wages: $33.42 with disabilities versus $35.64 without — a $2.22 gap (Statistics Canada, 2024). Ontario's minimum wage is $17.95/hour from Oct 1, 2026 — below what many with disabilities need to cover rent, medication, and basics.
 
 Many of us loved our jobs. My job was a passion, a big part of me. Losing it gutted me. I wish I could put on my scrubs and be with my clients. My terrible back, my fall risk, my body say otherwise. Needing help managing home and personal care isn't laziness. It's reality.
 
