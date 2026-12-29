@@ -553,32 +553,49 @@ Stop this stigma. Actually listen, understand, comprehend. There are bigger issu
       },
       {
         type: 'text',
-        content: `Statistics Canada, Canadian Survey on Disability 2022: https://www150.statcan.gc.ca/n1/daily-quotidien/231201/dq231201b-eng.pdf
-Fraser Institute, Waiting Your Turn 2026: https://www.fraserinstitute.org/sites/default/files/2026-11/waiting-your-turn-2026_0.pdf
-Fraser Institute, Waiting Your Turn 2025: https://www.fraserinstitute.org/sites/default/files/2025-12/waiting-your-turn-2025-17913.pdf
-Ontario ODSP: http://www.ontario.ca/page/income-support-odsp
-ODSP drug benefits: http://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/98-drug-benefits
-CMHC Thunder Bay rental: https://www03.cmhc-schl.gc.ca/hmip-pimh/en/TableMapChart/TableMatchingCriteria?GeographyType=MetropolitanMajorArea&GeographyId=2240&CategoryLevel1=Primary%20Rental%20Market&CategoryLevel2=Summary%20Statistics&RowField=TIMESERIES
-Maytree Welfare in Canada: https://maytree.com/changing-systems/data-measuring/welfare-in-canada/ontario/
-Canada Disability Benefit: https://www.canada.ca/en/employment-social-development/news/2025/06/canada-disability-benefit.html
-Feed Ontario Hunger Report: https://feedontario.ca/hunger-report-2025/
-CIHI injury hospitalizations: https://www.cihi.ca/en/injury-and-trauma-emergency-department-and-hospitalization-statistics
-OHRC duty to accommodate: https://www.ohrc.on.ca/en/policy-statement-duty-accommodate-under-ontario-human-rights-code
-Statistics Canada food affordability: https://www.statcan.gc.ca/o1/en/plus/9354-food-availability-and-affordability-canada
-OMA northern physician shortages: https://dev.oma-epi.oma.org/siteassets/oma/media/pagetree/advocacy/political-action/provincial-advocacy/pre-budget-submission/2025-26-oma-pre-budget-submission.pdf
-Statistics Canada, Labour market characteristics 2024: https://www150.statcan.gc.ca/n1/daily-quotidien/250514/dq250514b-eng.htm
-Feed Ontario, 1 in 3 food bank users have disabilities: https://feedontario.ca/story/hunger-has-many-faces-people-with-disabilities/
-StatCan disability labour 2025 table: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410047701
-StatCan disability 2024: https://www150.statcan.gc.ca/n1/pub/71-222-x/71-222-x2025001-eng.htm
-Government of Canada minimum wage table: https://minwage-salairemin.service.canada.ca/en/general.html?1a4e3877_page=3&4afa040f_page=2&dbe437e9_page=38
-Ontario minimum wage: https://news.ontario.ca/en/release/1007239/ontario_raising_minimum_wage_to_protect_workers_and_support_a_competitive_economy
-AWCBC injured worker benefits: https://awcbc.org/files/benchmark-tables/Key-Benefits-Information-2025-en-new.pdf
-Seniors income: https://www150.statcan.gc.ca/n1/daily-quotidien/260429/dq260429a-eng.htm?indid=11361-1&indgeo=0
-OAS/GIS payments: https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html
-Veterans income study: https://www.veterans.gc.ca/en/about-vac/research/research-papers/income-study-2026-pre-and-post-release-income-regular-force-veterans
-Caregivers: https://www150.statcan.gc.ca/n1/pub/89-652-x/89-652-x2024002-eng.htm
-Indigenous employment quality: https://www.statcan.gc.ca/o1/en/app/8314-quality-employment-canada-summer-2025-update
-Canada Disability Benefit amount: https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/amount.html`
+        content: `Sources
+
+Disability & Labour
+- Statistics Canada, Canadian Survey on Disability 2022: https://www150.statcan.gc.ca/n1/daily-quotidien/231201/dq231201b-eng.pdf
+- Statistics Canada, Labour market characteristics 2024: https://www150.statcan.gc.ca/n1/daily-quotidien/250514/dq250514b-eng.htm
+- StatCan disability labour 2025 table: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410047701
+- StatCan disability 2024: https://www150.statcan.gc.ca/n1/pub/71-222-x/71-222-x2025001-eng.htm
+- Caregivers: https://www150.statcan.gc.ca/n1/pub/89-652-x/89-652-x2024002-eng.htm
+
+Wait Times & Health Care
+- Fraser Institute, Waiting Your Turn 2026: https://www.fraserinstitute.org/sites/default/files/2026-11/waiting-your-turn-2026_0.pdf
+- Fraser Institute, Waiting Your Turn 2025: https://www.fraserinstitute.org/sites/default/files/2025-12/waiting-your-turn-2025-17913.pdf
+- CIHI injury hospitalizations: https://www.cihi.ca/en/injury-and-trauma-emergency-department-and-hospitalization-statistics
+- OMA northern physician shortages: https://dev.oma-epi.oma.org/siteassets/oma/media/pagetree/advocacy/political-action/pre-budget-submission/2025-26-oma-pre-budget-submission.pdf
+
+Income & Benefits
+- Ontario ODSP: http://www.ontario.ca/page/income-support-odsp
+- ODSP drug benefits: http://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/98-drug-benefits
+- Canada Disability Benefit: https://www.canada.ca/en/employment-social-development/news/2025/06/canada-disability-benefit.html
+- Canada Disability Benefit amount: https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/amount.html
+- OAS/GIS payments: https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html
+- Veterans income study: https://www.veterans.gc.ca/en/about-vac/research/research-papers/income-study-2026-pre-and-post-release-income-regular-force-veterans
+- Seniors income: https://www150.statcan.gc.ca/n1/daily-quotidien/260429/dq260429a-eng.htm?indid=11361-1&indgeo=0
+- AWCBC injured worker benefits: https://awcbc.org/files/benchmark-tables/Key-Benefits-Information-2025-en-new.pdf
+
+Housing, Wages & Cost of Living
+- CMHC Thunder Bay rental: https://www03.cmhc-schl.gc.ca/hmip-pimh/en/TableMapChart/TableMatchingCriteria?GeographyType=MetropolitanMajorArea&GeographyId=2240&CategoryLevel1=Primary%20Rental%20Market&CategoryLevel2=Summary%20Statistics&RowField=TIMESERIES
+- Ontario minimum wage: https://news.ontario.ca/en/release/1007239/ontario_raising_minimum_wage_to_protect_workers_and_support_a_competitive_economy
+- Government of Canada minimum wage table: https://minwage-salairemin.service.canada.ca/en/general.html?1a4e3877_page=3&4afa040f_page=2&dbe437e9_page=38
+- Statistics Canada food affordability: https://www.statcan.gc.ca/o1/en/plus/9354-food-availability-and-affordability-canada
+
+Food Security
+- Feed Ontario Hunger Report: https://feedontario.ca/hunger-report-2025/
+- Feed Ontario, 1 in 3 food bank users have disabilities: https://feedontario.ca/story/hunger-has-many-faces-people-with-disabilities/
+
+Accessibility & Rights
+- OHRC duty to accommodate: https://www.ohrc.on.ca/en/policy-statement-duty-accommodate-under-ontario-human-rights-code
+
+Indigenous Employment
+- Indigenous employment quality: https://www.statcan.gc.ca/o1/en/app/8314-quality-employment-canada-summer-2025-update
+
+Welfare Data
+- Maytree Welfare in Canada: https://maytree.com/changing-systems/data-measuring/welfare-in-canada/ontario/`
       },
     ],
   },
