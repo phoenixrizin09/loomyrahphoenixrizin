@@ -567,7 +567,18 @@ OHRC duty to accommodate: https://www.ohrc.on.ca/en/policy-statement-duty-accomm
 Statistics Canada food affordability: https://www.statcan.gc.ca/o1/en/plus/9354-food-availability-and-affordability-canada
 OMA northern physician shortages: https://dev.oma-epi.oma.org/siteassets/oma/media/pagetree/advocacy/political-action/provincial-advocacy/pre-budget-submission/2025-26-oma-pre-budget-submission.pdf
 Statistics Canada, Labour market characteristics 2024: https://www150.statcan.gc.ca/n1/daily-quotidien/250514/dq250514b-eng.htm
-Feed Ontario, 1 in 3 food bank users have disabilities: https://feedontario.ca/story/hunger-has-many-faces-people-with-disabilities/`
+Feed Ontario, 1 in 3 food bank users have disabilities: https://feedontario.ca/story/hunger-has-many-faces-people-with-disabilities/
+StatCan disability labour 2025 table: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410047701
+StatCan disability 2024: https://www150.statcan.gc.ca/n1/pub/71-222-x/71-222-x2025001-eng.htm
+Government of Canada minimum wage table: https://minwage-salairemin.service.canada.ca/en/general.html?1a4e3877_page=3&4afa040f_page=2&dbe437e9_page=38
+Ontario minimum wage: https://news.ontario.ca/en/release/1007239/ontario_raising_minimum_wage_to_protect_workers_and_support_a_competitive_economy
+AWCBC injured worker benefits: https://awcbc.org/files/benchmark-tables/Key-Benefits-Information-2025-en-new.pdf
+Seniors income: https://www150.statcan.gc.ca/n1/daily-quotidien/260429/dq260429a-eng.htm?indid=11361-1&indgeo=0
+OAS/GIS payments: https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html
+Veterans income study: https://www.veterans.gc.ca/en/about-vac/research/research-papers/income-study-2026-pre-and-post-release-income-regular-force-veterans
+Caregivers: https://www150.statcan.gc.ca/n1/pub/89-652-x/89-652-x2024002-eng.htm
+Indigenous employment quality: https://www.statcan.gc.ca/o1/en/app/8314-quality-employment-canada-summer-2025-update
+Canada Disability Benefit amount: https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/amount.html`
       },
     ],
   },
